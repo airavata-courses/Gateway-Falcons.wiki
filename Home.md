@@ -1,0 +1,44 @@
+# Welcome to Country Cycle's Wiki
+
+## Project Idea
+The goal of this project is to provide a standalone application for people who embark on adventures and want to share their live experiences along the way.
+
+## Napkin Diagram
+
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/images/napkin-diagram.png)
+
+## Architecture 
+
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/images/architecture-diagram.png)
+
+
+## Traveler Functionalities
+
+1. Live-stream journey
+2. Automatically upload and analyze diet, location, and fitness data
+3. Upload various types of media
+4. Collect donations and corporate sponsorships 
+
+ 
+## Features
+
+1. View live-stream of the traveler's journey
+2. Track diet, location, and fitness data of traveler
+3. View and comment on media uploaded throughout the journey
+4. Donate and help fund the journey
+
+## Live Demo
+Coming soon!
+
+## Installation
+Coming soon!
+
+## Start the front-end application
+
+## Start the back-end application
+
+## Contacts
+Feel free to reach out to us with any questions or comments
+Tyler Citrin: tcitrin@iu.edu
+Chirag Galani: cgalani@iu.edu
+Praneta Paithankar: ppaithan@iu.edu
