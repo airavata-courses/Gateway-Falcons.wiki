@@ -20,7 +20,7 @@ The goal of this project is to provide a standalone application for people who e
 4. Collect donations and corporate sponsorships 
 
  
-## Features
+## Viewer Features
 
 1. View live-stream of the traveler's journey
 2. Track diet, location, and fitness data of traveler
@@ -34,11 +34,16 @@ Coming soon!
 Coming soon!
 
 ## Start the front-end application
+Coming soon!
 
 ## Start the back-end application
+Coming soon!
 
 ## Contacts
 Feel free to reach out to us with any questions or comments
+
 Tyler Citrin: tcitrin@iu.edu
+
 Chirag Galani: cgalani@iu.edu
+
 Praneta Paithankar: ppaithan@iu.edu
