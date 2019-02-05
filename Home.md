@@ -40,13 +40,17 @@ open a terminal and enter:
 
 > `git clone https://github.com/airavata-courses/Gateway-Falcons.git back-end`
 
-> `cd back-end`
+> `cd front-end`
 
-> `npm run install`
-
-> `cd ../front-end`
+> `git checkout react-ui`
 
 > `npm i`
+
+> `cd ../back-end`
+
+> `git checkout server-dev`
+
+> `npm run install`
 
 
 ## Start the front-end application
@@ -55,13 +59,12 @@ open a terminal and enter:
 
 > `npm start`
 
+
 ## Start the back-end application 
 
 (in 2 terminals, both separate from the front-end, so 3 terminals in total so far)
 
-> `cd back-end`
-
-> `cd server`
+> `cd back-end/server`
 
 > `npm start`
 
