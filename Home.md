@@ -31,7 +31,15 @@ The goal of this project is to provide a standalone application for people who e
 Coming soon!
 
 ## Installation
-Coming soon!
+open a terminal and enter:
+> `mkdir gateway-falcons`
+
+> `cd gateway-falcons`
+
+> `git clone https://github.com/airavata-courses/Gateway-Falcons.git front-end`
+> `git clone https://github.com/airavata-courses/Gateway-Falcons.git back-end`
+> `cd back-end`
+> `npm run install`
 
 ## Start the front-end application
 Coming soon!
