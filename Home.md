@@ -37,15 +37,38 @@ open a terminal and enter:
 > `cd gateway-falcons`
 
 > `git clone https://github.com/airavata-courses/Gateway-Falcons.git front-end`
+
 > `git clone https://github.com/airavata-courses/Gateway-Falcons.git back-end`
+
 > `cd back-end`
+
 > `npm run install`
 
-## Start the front-end application
-Coming soon!
+> `cd ../front-end`
 
-## Start the back-end application
-Coming soon!
+> `npm i`
+
+
+## Start the front-end application
+
+> `cd front-end`
+
+> `npm start`
+
+## Start the back-end application 
+
+(in 2 terminals, both separate from the front-end, so 3 terminals in total so far)
+
+> `cd back-end`
+
+> `cd server`
+
+> `npm start`
+
+> `cd ../server-data-ms`
+
+> `npm start`
+
 
 ## Contacts
 Feel free to reach out to us with any questions or comments
