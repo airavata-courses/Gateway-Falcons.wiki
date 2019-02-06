@@ -107,6 +107,11 @@ Python microservices
 
 > pip install -r requirements.txt
 
+> To store the password in the system keyring, run
+
+> myfitnesspal store-password my_username
+
+
 > use the following command to run, flask application
 
 > flask run --host=127.0.0.1 --port=5000
