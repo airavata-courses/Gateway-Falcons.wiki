@@ -47,7 +47,7 @@ open a terminal and enter:
 
 > `git checkout react-ui`
 
-> `cd app'
+> `cd app`
 
 > `npm i`
 
