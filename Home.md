@@ -77,9 +77,13 @@ open a terminal and enter:
 
 ## Instructions for Java Spring Microservice 
 
-> `git clone https://github.com/airavata-courses/Gateway-Falcons.git java-spring-ms`
+> `git clone https://github.com/airavata-courses/Gateway-Falcons.git media-service`
 
-> `cd java-spring-ms`
+> `cd media-service/`
+
+> `git checkout media-service`
+
+> `git pull`
 
 > Import the project in IntelliJ as Maven project 
 
