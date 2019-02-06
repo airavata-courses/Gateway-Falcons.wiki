@@ -32,6 +32,8 @@ Coming soon!
 
 ## Installation
 
+***We strongly suggest using vs-code on both Mac and windows***
+
 ## Instructions for Node.js (Server & Microservice) and Reactjs front-end
 
 open a terminal and enter:
