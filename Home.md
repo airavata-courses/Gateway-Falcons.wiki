@@ -103,7 +103,7 @@ Python microservices
 
 > cd diet
 
-> source flaskenv/bin/activate
+> source flaskvenv/bin/activate
 
 > pip install -r requirments.txt
 
@@ -119,7 +119,7 @@ Python microservices
 
 > cd fitness
 
-> source flaskenv/bin/activate
+> source flaskvenv/bin/activate
 
 > pip install -r requirments.txt
 
