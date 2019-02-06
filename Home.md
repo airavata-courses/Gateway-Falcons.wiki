@@ -105,7 +105,7 @@ Python microservices
 
 > source flaskvenv/bin/activate
 
-> pip install -r requirments.txt
+> pip install -r requirements.txt
 
 > use the following command to run, flask application
 
@@ -121,7 +121,7 @@ Python microservices
 
 > source flaskvenv/bin/activate
 
-> pip install -r requirments.txt
+> pip install -r requirements.txt
 
 > use the following command to run, flask application
 
