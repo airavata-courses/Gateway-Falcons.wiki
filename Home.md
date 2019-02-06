@@ -123,7 +123,9 @@ Python microservices
 
 > cd diet
 
-> source flaskvenv/bin/activate
+> python3 -m virtualenv env
+
+> source env/bin/activate
 
 > pip install -r requirements.txt
 
@@ -148,7 +150,9 @@ Python microservices
 
 > cd fitness
 
-> source flaskvenv/bin/activate
+> python3 -m virtualenv env
+
+> source env/bin/activate
 
 > pip install -r requirements.txt
 
