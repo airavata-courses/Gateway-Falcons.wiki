@@ -101,7 +101,7 @@ Python microservices
 
 > `git clone https://github.com/airavata-courses/Gateway-Falcons.git diet-service`
 
-> cd diet-service
+> cd diet
 
 > source flaskenv/bin/activate
 
@@ -117,7 +117,7 @@ Python microservices
 
 > `git clone https://github.com/airavata-courses/Gateway-Falcons.git fitness-service`
 
-> cd fitness-service
+> cd fitness
 
 > source flaskenv/bin/activate
 
