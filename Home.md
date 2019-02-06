@@ -130,7 +130,7 @@ Python microservices
 > After running the microservice, run fitnessCron.py to create cron job for fetching diet data.
 
 Note: 
-Please make sure that port used for running is same as the port mentioned in cron.py file.
+Please make sure that port used for running the microservice is same as the port mentioned in cron.py file.
 
 ## Contacts
 Feel free to reach out to us with any questions or comments
