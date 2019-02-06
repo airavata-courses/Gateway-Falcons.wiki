@@ -132,6 +132,8 @@ Python microservices
 > To store the password in the system keyring, run
 
 > `myfitnesspal store-password my_username`
+ 
+username and password are provided in an email.
 
 
 > use the following command to run, flask application
