@@ -69,6 +69,10 @@ open a terminal and enter:
 
 (in 2 terminals, both separate from the front-end, so 3 terminals in total so far)
 
+**Obtain necessary credential files:**
+- config folder
+- .env file
+
 > `cd back-end/server`
 
 > `npm start`
