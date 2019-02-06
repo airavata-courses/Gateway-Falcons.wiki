@@ -117,6 +117,10 @@ Python microservices
 
 > `git clone https://github.com/airavata-courses/Gateway-Falcons.git diet-service`
 
+> `cd diet-service/`
+
+> `git checkout diet-service`
+
 > cd diet
 
 > source flaskvenv/bin/activate
@@ -137,6 +141,10 @@ Python microservices
 ### To run fitness microservice:
 
 > `git clone https://github.com/airavata-courses/Gateway-Falcons.git fitness-service`
+
+> `cd fitness-service/`
+
+> `git checkout fitness-service`
 
 > cd fitness
 
