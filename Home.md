@@ -51,7 +51,7 @@ open a terminal and enter:
 
 > `npm i`
 
-> `cd ../back-end`
+> `cd ../../back-end`
 
 > `git checkout server-dev`
 
