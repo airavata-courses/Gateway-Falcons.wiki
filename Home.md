@@ -64,9 +64,7 @@ open a terminal and enter:
 
 **Load the back-end folder in VS code and Create a new Terminal**
 
-**Obtain necessary credential files and place them as follows:**
-- config folder in the server folder
-- .env file in server folder
+**Obtain necessary credential config zip file and extract them in the back-end/server folder:**
 
 > `cd server`
 
@@ -74,9 +72,7 @@ open a terminal and enter:
 
 **Create a new Terminal**
 
-**Obtain necessary credential files and place them as follows:**
-- config folder in server-data-ms folder
-- .env file in server-data-ms folder
+**Obtain necessary credential config zip file (received in the email) and extract them in the back-end/server-data-ms folder:**
 
 > `cd server-data-ms`
 
@@ -131,7 +127,7 @@ Python microservices
 
 > To store the password in the system keyring, run
 
-> `myfitnesspal store-password my_username`
+> `myfitnesspal store-password my_username` [Please check the credentials on the email for my_username and password]
  
 username and password are provided in an email.
 
