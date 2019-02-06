@@ -91,6 +91,47 @@ open a terminal and enter:
 
 > Run the application and the server should be running
 
+## Instructions for python microservices
+
+Python microservices
+1. diet microservice
+2. fitness microservice
+
+### To run diet microservice:
+
+> `git clone https://github.com/airavata-courses/Gateway-Falcons.git diet-service`
+
+> cd diet-service
+
+> source flaskenv/bin/activate
+
+> pip install -r requirments.txt
+
+> use the following command to run, flask application
+
+> flask run --host=127.0.0.1 --port=5000
+
+> After running the microservice, run dietCron.py to create cron job for fetching diet data
+
+### To run fitness microservice:
+
+> `git clone https://github.com/airavata-courses/Gateway-Falcons.git fitness-service`
+
+> cd fitness-service
+
+> source flaskenv/bin/activate
+
+> pip install -r requirments.txt
+
+> use the following command to run, flask application
+
+> flask run --host=127.0.0.1 --port=5001
+
+> After running the microservice, run fitnessCron.py to create cron job for fetching diet data.
+
+Note: 
+Please make sure that port used for running is same as the port mentioned in cron.py file.
+
 ## Contacts
 Feel free to reach out to us with any questions or comments
 
