@@ -129,9 +129,6 @@ Python microservices
 
 > `myfitnesspal store-password my_username` [Please check the credentials on the email for my_username and password]
  
-username and password are provided in an email.
-
-
 > use the following command to run, flask application
 
 > `flask run --host=127.0.0.1 --port=5000`
