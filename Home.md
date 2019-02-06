@@ -32,7 +32,7 @@ Coming soon!
 
 ## Installation
 
-##Instructions for Node.js (Server & Microservice) and Reactjs front-end
+## Instructions for Node.js (Server & Microservice) and Reactjs front-end
 
 open a terminal and enter:
 > `mkdir gateway-falcons`
@@ -75,8 +75,17 @@ open a terminal and enter:
 
 > `npm start`
 
-##Instructions for Java Spring Microservice 
+## Instructions for Java Spring Microservice 
 
+> `git clone https://github.com/airavata-courses/Gateway-Falcons.git java-spring-ms`
+
+> `cd java-spring-ms`
+
+> Import the project in IntelliJ as Maven project 
+
+> Open src>main>java>GreetingController.java and replace the lines 22, 23 & 24 with credentials received in the email
+
+> Run the application and the server should be running
 
 ## Contacts
 Feel free to reach out to us with any questions or comments
