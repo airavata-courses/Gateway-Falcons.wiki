@@ -32,7 +32,7 @@ Coming soon!
 
 ## Installation
 
-***We strongly suggest using vs-code on both Mac and windows***
+***We strongly suggest using VS-code on both Mac and windows***
 
 ## Instructions for Node.js (Server & Microservice) and Reactjs front-end
 
@@ -62,7 +62,7 @@ open a terminal and enter:
 
 ## Start the front-end application
 
-> `cd front-end/app`
+> `cd ../front-end/app`
 
 > `npm start`
 
@@ -71,6 +71,8 @@ open a terminal and enter:
 
 (in 2 terminals, both separate from the front-end, so 3 terminals in total so far)
 
+**Create a new Terminal**
+
 **Obtain necessary credential files:**
 - config folder
 - .env file
@@ -78,6 +80,8 @@ open a terminal and enter:
 > `cd back-end/server`
 
 > `npm start`
+
+**Create a new Terminal**
 
 > `cd ../server-data-ms`
 
