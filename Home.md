@@ -60,32 +60,36 @@ open a terminal and enter:
 > `npm run install`
 
 
+## Start the back-end application 
+
+**Load the back-end folder in VS code and Create a new Terminal**
+
+**Obtain necessary credential files and place them as follows:**
+- config folder in the server folder
+- .env file in server folder
+
+> `cd server`
+
+> `npm start`
+
+**Create a new Terminal**
+
+**Obtain necessary credential files and place them as follows:**
+- config folder in server-ms folder
+- .env file in server-ms folder
+
+> `cd server-data-ms`
+
+> `npm start`
+
 ## Start the front-end application
+
+**Create a new Terminal**
 
 > `cd ../front-end/app`
 
 > `npm start`
 
-
-## Start the back-end application 
-
-(in 2 terminals, both separate from the front-end, so 3 terminals in total so far)
-
-**Create a new Terminal**
-
-**Obtain necessary credential files:**
-- config folder
-- .env file
-
-> `cd back-end/server`
-
-> `npm start`
-
-**Create a new Terminal**
-
-> `cd ../server-data-ms`
-
-> `npm start`
 
 ## Instructions for Java Spring Microservice 
 
