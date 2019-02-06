@@ -75,8 +75,8 @@ open a terminal and enter:
 **Create a new Terminal**
 
 **Obtain necessary credential files and place them as follows:**
-- config folder in server-ms folder
-- .env file in server-ms folder
+- config folder in server-data-ms folder
+- .env file in server-data-ms folder
 
 > `cd server-data-ms`
 
@@ -121,22 +121,22 @@ Python microservices
 
 > `git checkout diet-service`
 
-> cd diet
+> `cd diet`
 
-> python3 -m virtualenv env
+> `python3 -m virtualenv env`
 
-> source env/bin/activate
+> `source env/bin/activate`
 
-> pip install -r requirements.txt
+> `pip install -r requirements.txt`
 
 > To store the password in the system keyring, run
 
-> myfitnesspal store-password my_username
+> `myfitnesspal store-password my_username`
 
 
 > use the following command to run, flask application
 
-> flask run --host=127.0.0.1 --port=5000
+> `flask run --host=127.0.0.1 --port=5000`
 
 > After running the microservice, run dietCron.py to create cron job for fetching diet data
 
@@ -148,17 +148,17 @@ Python microservices
 
 > `git checkout fitness-service`
 
-> cd fitness
+> `cd fitness`
 
-> python3 -m virtualenv env
+> `python3 -m virtualenv env`
 
-> source env/bin/activate
+> `source env/bin/activate`
 
-> pip install -r requirements.txt
+> `pip install -r requirements.txt`
 
 > use the following command to run, flask application
 
-> flask run --host=127.0.0.1 --port=5001
+> `flask run --host=127.0.0.1 --port=5001`
 
 > After running the microservice, run fitnessCron.py to create cron job for fetching diet data.
 
