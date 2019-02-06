@@ -60,7 +60,7 @@ open a terminal and enter:
 
 ## Start the front-end application
 
-> `cd front-end`
+> `cd front-end/app`
 
 > `npm start`
 
