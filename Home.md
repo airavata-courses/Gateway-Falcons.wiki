@@ -135,7 +135,13 @@ Python microservices
 
 > `flask run --host=127.0.0.1 --port=5000`
 
-> After running the microservice, run dietCron.py to create cron job for fetching diet data
+> Open a new terminal and run the following command:
+
+> `source env/bin/activate`
+
+> `python3 dietCron.py`
+
+
 
 ### To run fitness microservice:
 
@@ -157,7 +163,11 @@ Python microservices
 
 > `flask run --host=127.0.0.1 --port=5001`
 
-> After running the microservice, run fitnessCron.py to create cron job for fetching diet data.
+> Open a new terminal and run the following command:
+
+> `source env/bin/activate`
+
+> `python3 fitnessCron.py`
 
 Note: 
 Please make sure that port used for running the microservice is same as the port mentioned in cron.py file.
