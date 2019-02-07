@@ -97,11 +97,13 @@ open a terminal and enter:
 
 > `git pull`
 
-> Import the project in IntelliJ as Maven project 
+> `cd java-spring-microservice`
 
 > Open src>main>java>GreetingController.java and replace the lines 22, 23 & 24 with credentials received in the email
 
-> Run the application and the server should be running
+> `mvn package`
+
+> `java -jar target/gs-rest-service-0.1.0.jar`
 
 ## Instructions for python microservices
 
