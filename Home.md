@@ -106,6 +106,7 @@ open a terminal and enter:
 > `java -jar target/gs-rest-service-0.1.0.jar`
 
 ## Instructions for python microservices
+Required: python3, virtualenv
 
 Python microservices
 1. diet microservice
