@@ -99,7 +99,7 @@ open a terminal and enter:
 
 > `cd java-spring-microservice`
 
-> Open src>main>java>GreetingController.java and replace the lines 22, 23 & 24 with credentials received in the email
+> Open java-spring-microservice>src>main>java>hello>GreetingController.java and replace the lines 22, 23 & 24 with credentials received in the email
 
 > `mvn package`
 
