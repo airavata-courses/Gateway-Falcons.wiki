@@ -132,9 +132,9 @@ Python microservices
 
 ***For Mac/Linux***
 
-> `python3 -m virtualenv diet-env`
+> `python3 -m virtualenv diet_env`
 
-> `source env/bin/activate`
+> `source diet_env/bin/activate`
 
 ***For Windows***
 
@@ -164,7 +164,7 @@ Python microservices
 
 ***For Mac/Linux***
 
-> `source env/bin/activate`
+> `source diet_env/bin/activate`
 
 > `python3 dietCron.py`
 
@@ -186,9 +186,9 @@ Python microservices
 
 ***For Mac/Linux***
 
-> `python3 -m virtualenv env`
+> `python3 -m virtualenv fitness_env`
 
-> `source env/bin/activate`
+> `source fitness_env/bin/activate`
 
 ***For Windows***
 
@@ -212,7 +212,7 @@ Python microservices
 
 ***For Mac/Linux***
 
-> `source env/bin/activate`
+> `source fitness_env/bin/activate`
 
 > `python3 fitnessCron.py`
 
