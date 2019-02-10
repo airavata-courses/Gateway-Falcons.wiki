@@ -128,7 +128,7 @@ Python microservices
 
 > `cd diet`
 
-**For Mac/Linux**
+***For Mac/Linux***
 
 > `python3 -m virtualenv diet-env`
 
@@ -154,7 +154,11 @@ Python microservices
 
 > Open a new terminal and run the following command:
 
+***For Mac/Linux***
+
 > `source env/bin/activate`
+
+**For both**
 
 > `python3 dietCron.py`
 
