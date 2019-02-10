@@ -128,9 +128,21 @@ Python microservices
 
 > `cd diet`
 
+**For Mac/Linux**
+
 > `python3 -m virtualenv env`
 
 > `source env/bin/activate`
+
+***For Windows***
+
+> `pip install virtualenvwrapper-win`
+
+*** THIS HAS TO BE DONE IN WINDOWS POWERSHELL ***
+
+> `mkvirtualenv flaskapi-env`
+
+*** (back to both) ***
 
 > `pip install -r requirements.txt`
 
