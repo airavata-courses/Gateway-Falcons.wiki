@@ -141,10 +141,10 @@ Python microservices
 > `pip install windows-curses`
 
 > To create virtual environment,
- `virtualenv env`
+ `virtualenv diet_env`
 
 > Activate your virtualenv: on Windows, virtualenv creates a batch file 
- `\env\Scripts\activate`
+ `\diet_env\Scripts\activate`
 
 ***(back to both)***
 
@@ -170,7 +170,7 @@ Python microservices
 
 ***For Windows***
 
-> `\env\Scripts\activate`
+> `\diet_env\Scripts\activate`
 
 > `python3 dietCronW.py`
  
@@ -193,10 +193,10 @@ Python microservices
 ***For Windows***
 
 > To create virtual environment,
- `virtualenv env`
+ `virtualenv fitness_env`
 
 > Activate your virtualenv: on Windows, virtualenv creates a batch file 
- `\env\Scripts\activate`
+ `\fitness_env\Scripts\activate`
 
 ***(back to both)***
 
@@ -218,7 +218,7 @@ Python microservices
 
 ***For Windows***
 
-> `\env\Scripts\activate`
+> `\fitness_env\Scripts\activate`
 
 > `python3 fitnessCronW.py`
 
