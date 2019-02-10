@@ -90,7 +90,9 @@ open a terminal and enter:
 ## Instructions for Java Spring Microservice 
 
 Prerequisites:
+
 Maven: https://maven.apache.org/install.html
+
 Java: https://www.java.com/en/download/help/download_options.xml
 
 > `git clone https://github.com/airavata-courses/Gateway-Falcons.git media-service`
