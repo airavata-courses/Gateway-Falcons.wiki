@@ -112,7 +112,9 @@ Java: https://www.java.com/en/download/help/download_options.xml
 > `java -jar target/gs-rest-service-0.1.0.jar`
 
 ## Instructions for python microservices
-Required: python3, virtualenv
+Required: 
++ python3 [Download](https://www.python.org/downloads/)
++ virtualenv `pip install virtualenv`
 
 Python microservices
 1. diet microservice
@@ -136,9 +138,13 @@ Python microservices
 
 ***For Windows***
 
-> `pip install virtualenvwrapper-win`
+> `pip install windows-curses`
 
-> ***THIS HAS TO BE DONE IN WINDOWS POWERSHELL:*** `mkvirtualenv diet-env`
+> To create virtual environment,
+ `virtualenv env`
+
+> Activate your virtualenv: on Windows, virtualenv creates a batch file 
+ `\env\Scripts\activate`
 
 ***(back to both)***
 
@@ -146,24 +152,28 @@ Python microservices
 
 > To store the password in the system keyring, run
 
-> `myfitnesspal store-password my_username` [Please check the credentials on the email for my_username and password]
+ `myfitnesspal store-password my_username` [Please check the credentials on the email for my_username and password]
  
-> use the following command to run, flask application
+> use the following command to run flask application
 
-> `flask run --host=127.0.0.1 --port=5000`
+`flask run --host=127.0.0.1 --port=5000`
 
 > Open a new terminal and run the following command:
+
+> `cd diet`
 
 ***For Mac/Linux***
 
 > `source env/bin/activate`
 
-**For both**
-
 > `python3 dietCron.py`
 
+***For Windows***
 
+> `\env\Scripts\activate`
 
+> `python3 dietCronW.py`
+ 
 ### To run fitness microservice:
 
 > `git clone https://github.com/airavata-courses/Gateway-Falcons.git fitness-service`
@@ -174,21 +184,43 @@ Python microservices
 
 > `cd fitness`
 
+***For Mac/Linux***
+
 > `python3 -m virtualenv env`
 
 > `source env/bin/activate`
 
+***For Windows***
+
+> To create virtual environment,
+ `virtualenv env`
+
+> Activate your virtualenv: on Windows, virtualenv creates a batch file 
+ `\env\Scripts\activate`
+
+***(back to both)***
+
 > `pip install -r requirements.txt`
 
-> use the following command to run, flask application
+> use the following command to run flask application
 
-> `flask run --host=127.0.0.1 --port=5001`
+ `flask run --host=127.0.0.1 --port=5001`
 
 > Open a new terminal and run the following command:
+
+> `cd fitness`
+
+***For Mac/Linux***
 
 > `source env/bin/activate`
 
 > `python3 fitnessCron.py`
+
+***For Windows***
+
+> `\env\Scripts\activate`
+
+> `python3 fitnessCronW.py`
 
 Note: 
 Please make sure that port used for running the microservice is same as the port mentioned in cron.py file.
