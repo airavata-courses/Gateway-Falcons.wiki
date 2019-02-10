@@ -138,13 +138,9 @@ Python microservices
 
 > `pip install virtualenvwrapper-win`
 
-> `pip install windows-curses`
+> ***THIS HAS TO BE DONE IN WINDOWS POWERSHELL:*** `mkvirtualenv flaskapi-env`
 
-*** THIS HAS TO BE DONE IN WINDOWS POWERSHELL ***
-
-> `mkvirtualenv flaskapi-env`
-
-*** (back to both) ***
+***(back to both)***
 
 > `pip install -r requirements.txt`
 
