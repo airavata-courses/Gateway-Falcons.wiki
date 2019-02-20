@@ -64,7 +64,7 @@ open a terminal and enter:
 
 **Load the back-end folder in VS code and Create a new Terminal**
 
-**Obtain necessary credential config zip file (received in the email) and extract them in the back-end/server folder:**
+**Obtain necessary credential config zip file (received in the email) and extract them in the back-end/server folder**
 
 > `cd server`
 
@@ -72,7 +72,7 @@ open a terminal and enter:
 
 **Create a new Terminal**
 
-**Obtain necessary credential config zip file (received in the email) and extract them in the back-end/server-data-ms folder:**
+**Obtain necessary credential config zip file (received in the email) and extract them in the back-end/server-data-ms folder**
 
 > `cd server-data-ms`
 
