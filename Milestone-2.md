@@ -43,41 +43,67 @@ Insert a dummy commit in the following branches to see the Jenkins pipeline buil
 Development Branches are as follows:
 
 Zookeeper Service Discovery: 
+
 Branch URL: https://github.com/airavata-courses/Gateway-Falcons/tree/service-discovery
+
 Jenkins Pipeline Name: ZookeeperPipeline
+
 Jenkins Pipeline URL: http://149.165.170.222:8080/job/ZookeeperPipeline/
+
 Test URL:
+
 Purpose: 
 
 Backend Server: https://github.com/airavata-courses/Gateway-Falcons/tree/server-dev
+
 Jenkins Pipeline Name: BackEnd_Pipeline
+
 Jenkins Pipeline URL: http://149.165.170.222:8080/job/BackEnd_Pipeline/
+
 Test URL: http://149.165.170.57:3001/
+
 Purpose: This server is built using the NodeJS Express Framework. It involves fetching data stored on the mongo databases received from the cron jobs. It also facilitates image management from the Media management microservice. This is the only point of contact for the front end of the application to fetch and send data.
 
 Media Service: https://github.com/airavata-courses/Gateway-Falcons/tree/media-service
+
 Jenkins Pipeline Name: Java Pipeline 
+
 Jenkins Pipeline URL: http://149.165.170.222:8080/job/Java%20Pipeline/
+
 Test URL: http://149.165.168.128:8081/greeting
+
 Purpose: This microservice is built using Java Spring Boot. It is responsible for fetching and storing images on our cloud provider (Cloudinary).
 
 Fitness Service: https://github.com/airavata-courses/Gateway-Falcons/tree/fitness-service
+
 Jenkins Pipeline Name: FitnessPipeline
+
 Jenkins Pipeline URL: http://149.165.170.222:8080/job/FitnessPipeline/
+
 Test URL:
+
 Purpose: 
 
 Diet Service: https://github.com/airavata-courses/Gateway-Falcons/tree/
+
 diet-service
+
 Jenkins Pipeline Name: Dietpipeline
+
 Jenkins Pipeline URL: http://149.165.170.222:8080/job/Dietpipeline/
+
 Test URL: 
+
 Purpose: 
 
 Front End: https://github.com/airavata-courses/Gateway-Falcons/tree/react-ui
+
 Jenkins Pipeline Name: Front_End_Pipeline
+
 Jenkins Pipeline URL: http://149.165.170.222:8080/job/Front_End_Pipeline/
+
 Test URL: http://149.165.170.161:3000
+
 Purpose: This is the front end of the application which displays all the integrated output of the application
 
 
