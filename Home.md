@@ -31,9 +31,6 @@ The goal of this project is to provide a standalone application for people who e
 ## User Stories
 
 
-## Microservices
-
-
 
 ## Contacts
 Feel free to reach out to us with any questions or comments
