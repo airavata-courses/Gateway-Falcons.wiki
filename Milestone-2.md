@@ -120,8 +120,16 @@ Development Branches are as follows:
 
 **Purpose**: This is the front end of the application which displays all the integrated output of the application
 
+***
+
+### Deploy Complete Application
 
 We have also built a separate pipeline which can run all the individual pipelines and deploy the complete project on their respective production servers servers
+
+Jenkins Pipeline Name: Deploy_Application
+
+Jenkins Pipeline URL: http://149.165.170.222:8080/job/deploy_application/
+
 
 
 ## Challenges faced
@@ -131,8 +139,5 @@ Front-end
 ### Deployment Issue
 We are using some third-party APIs which require to store data manually before using the API to fetch request. While automating the deployment, we were facing issues to provide the input to the script. We fixed this issue by using except script.
 
-
-Jenkins Pipeline Name: Deploy_Application
-Jenkins Pipeline URL: http://149.165.170.222:8080/job/deploy_application/
 
 
