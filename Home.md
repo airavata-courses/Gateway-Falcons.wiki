@@ -31,8 +31,7 @@ The goal of this project is to provide a standalone application for people who e
 ## User Stories
 
 
-## Live Demo
-Coming soon!
+## Microservices
 
 
 
