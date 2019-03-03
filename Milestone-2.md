@@ -144,7 +144,7 @@ We are using some third-party APIs which require to store data manually before u
 
 We faced multiple issues while accessing different instances on JetStream which included completely getting logged out of the Ubuntu Instance 2 times and having to re-run and set up the environment favorable for the development and production purposes. 
 
-TODO for future milestones:
+**TODO for future milestones:**
 * We plan to add multiple features for displaying more and more biker's data while he is cycling across the country. This includes the following information:
 * Live Location showing his exact location on an interactive map
 * Current and past Heart Rate activity
