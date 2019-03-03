@@ -28,6 +28,9 @@ The goal of this project is to provide a standalone application for people who e
 3. View and comment on media uploaded throughout the journey
 4. Donate and help fund the journey
 
+## User Strory
+
+
 ## Live Demo
 Coming soon!
 
