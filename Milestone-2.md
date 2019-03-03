@@ -1,4 +1,4 @@
-## Revised architecture diagram and use stories
+## Revised architecture diagram and user stories
 Please refer [Home](https://github.com/airavata-courses/Gateway-Falcons/wiki)
 
 ## Task accomplished
