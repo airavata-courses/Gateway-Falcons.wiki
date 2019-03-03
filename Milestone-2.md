@@ -140,6 +140,9 @@ We have also built a separate pipeline which can run all the individual pipeline
 
 In working with a real a client the back and forth design process was found to be very time-consuming and difficult. In the end we took a step back and found a theme layout that we suggested and eventually agreed upon.
 
+The theme integration also took some time as it was not built specifically for our framework, there was a lot of re-factoring and customization of components in order to "fit the pieces together" of the larger puzzle.
+
+
 After this we worked with the client to make quick mockups and reuse a lot of previously built pages and components to speed up the development process. We also encouraged the client to find samples of tools, widgets, etc. of related projects to either draw inspiration or directly incorporate into the project.
 
 ***
