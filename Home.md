@@ -14,6 +14,15 @@ The goal of this project is to provide a standalone application for people who e
 
 ## User Stories
 
+| As a...        | I want ...           | So that...  |
+| ------------- |:-------------:| :-------:|
+| Biker      | to have an account | so all my data is saved |
+| Biker      | to connect my devices  | I can track my journey |
+| Biker      | to have a live stream | to connect with users in the moment |
+| Biker      | to upload media | to capture memories |
+| Biker      | to raise funds | to support my trip and donate to research |
+
+
 
 
 ## Traveler Functionalities
