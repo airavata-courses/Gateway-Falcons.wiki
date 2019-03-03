@@ -138,6 +138,9 @@ Front-end
 ***
 ### Deployment Issue
 We are using some third-party APIs which require to store data manually before using the API to fetch request. While automating the deployment, we were facing issues to provide the input to the script. We fixed this issue by using except script.
+***
+### JetStreams Instance Setup issues
 
+We faced multiple issues while accessing different instances on JetStream which included completely getting logged out of the Ubuntu Instance 2 times and having to re-run and setup the environment favourable for the development and production purposes. 
 
 
