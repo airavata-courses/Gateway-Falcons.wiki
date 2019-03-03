@@ -41,7 +41,7 @@ We installed Zookeeper in standalone mode. After installation, we tried to creat
 
 * Insert a dummy commit in the following branches to see the Jenkins pipeline build, test on the development server and deploy on their respective production servers
 
-##Development Branches are as follows:
+## Development Branches are as follows:
 
 ### Zookeeper Service Discovery
 
