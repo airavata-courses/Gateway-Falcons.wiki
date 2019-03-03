@@ -91,7 +91,8 @@ Development Branches are as follows:
 
 **Test URL**: http://149.165.169.72:5001/get 
 
-**Purpose**: 
+**Purpose**: This microservice is developed in Python using the Flask framework. It runs as a cron job which fetches the latest diet data from Strava API. The data includes the outdoor activities performed recently by the user which can be Biking, Running, etc.
+
 
 ***
 ### Diet Service
@@ -103,7 +104,8 @@ Development Branches are as follows:
 
 **Test URL**: http://149.165.169.72:5000/add
 
-**Purpose**: 
+**Purpose**: This microservice is developed in Python using the Flask framework. It runs as a cron job which fetches the latest diet data from MyFitnessPal database. The data includes the amount of calories, nutritional information and the food items.
+
 ***
 
 ### Front End
