@@ -12,6 +12,9 @@ The goal of this project is to provide a standalone application for people who e
 ![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/images/architecture-diagram-v2.png)
 
 
+## User Stories
+
+
 
 ## Traveler Functionalities
 
@@ -28,7 +31,6 @@ The goal of this project is to provide a standalone application for people who e
 3. View and comment on media uploaded throughout the journey
 4. Donate and help fund the journey
 
-## User Stories
 
 
 
