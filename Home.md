@@ -23,7 +23,7 @@ The goal of this project is to provide a standalone application for people who e
 | Biker      | to raise funds | to support my trip and donate to research |
 
 
-
+## Implemented Functionalities so far
 
 ## Traveler Functionalities
 
