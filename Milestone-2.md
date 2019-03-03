@@ -136,7 +136,12 @@ We have also built a separate pipeline which can run all the individual pipeline
 
 ## Challenges faced
 
-Front-end 
+**Front-end**
+
+In working with a real a client the back and forth design process was found to be very time-consuming and difficult. In the end we took a step back and found a theme layout that we suggested and eventually agreed upon.
+
+After this we worked with the client to make quick mockups and reuse a lot of previously built pages and components to speed up the development process. We also encouraged the client to find samples of tools, widgets, etc. of related projects to either draw inspiration or directly incorporate into the project.
+
 ***
 ### Deployment Issue
 We are using some third-party APIs which require to store data manually before using the API to fetch request. While automating the deployment, we were facing issues to provide the input to the script. We fixed this issue by using except script.
