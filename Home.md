@@ -23,9 +23,9 @@ The goal of this project is to provide a standalone application for people who e
 | Biker      | to raise funds | to support my trip and donate to research |
 
 
-## Implemented Functionalities so far
+## Features + Functionalities underway
 
-## Traveler Functionalities
+### Traveler Functionalities
 
 1. Live-stream journey
 2. Automatically upload and analyze diet, location, and fitness data
@@ -33,7 +33,7 @@ The goal of this project is to provide a standalone application for people who e
 4. Collect donations and corporate sponsorships 
 
  
-## Viewer Features
+### Viewer Features
 
 1. View live-stream of the traveler's journey
 2. Track diet, location, and fitness data of traveler
