@@ -41,7 +41,7 @@ We worked on the front end to make it more user-friendly. We also improved diet 
 
 Development Branches are as follows:
 
-### Zookeeper Service Discovery: 
+### Zookeeper Service Discovery
 
 **Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/service-discovery
 
