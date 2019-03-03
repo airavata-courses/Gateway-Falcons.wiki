@@ -34,92 +34,89 @@ We installed Zookeeper in standalone mode. After installation, we tried to creat
 We worked on the front end to make it more user-friendly. We also improved diet and fitness microservices to increase security.
 
 ## Steps to run the project
- Steps to run the project:
-Jenkins Server: http://149.165.170.222:8080
-Credentials have been mailed to the peer reviewers and AIs
+ 
+* Jenkins Server: http://149.165.170.222:8080 (Credentials have been mailed to the peer reviewers and AIs)
 
-Insert a dummy commit in the following branches to see the Jenkins pipeline build, test on the development server and deploy on their respective production servers
+* Insert a dummy commit in the following branches to see the Jenkins pipeline build, test on the development server and deploy on their respective production servers
 
 Development Branches are as follows:
 
 ### Zookeeper Service Discovery: 
 
-Branch URL: https://github.com/airavata-courses/Gateway-Falcons/tree/service-discovery
+***Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/service-discovery
 
-Jenkins Pipeline Name: ZookeeperPipeline
+**Jenkins Pipeline Name**: ZookeeperPipeline
 
-Jenkins Pipeline URL: http://149.165.170.222:8080/job/ZookeeperPipeline/
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/ZookeeperPipeline/
 
-Test URL: http://149.165.157.75:5000/getservice 
+**Test URL**: http://149.165.157.75:5000/getservice 
           Post request: {"servicePath":"falcons/services/servicename"}
           e.g.  {"servicePath":"falcons/services/media"}
 
-Purpose: Zookeeper is installed on this server. This pipeline is used to deploy the zookeeper REST API application in python. This application is used by other microservices to register or deregister itself. React-UI uses this application to get the IP address of each service.
+**Purpose**: Zookeeper is installed on this server. This pipeline is used to deploy the zookeeper REST API application in python. This application is used by other microservices to register or deregister itself. React-UI uses this application to get the IP address of each service.
 
 ****
 ### Backend Server
 
-Branch URL: https://github.com/airavata-courses/Gateway-Falcons/tree/server-dev
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/server-dev
 
-Jenkins Pipeline Name: BackEnd_Pipeline
+**Jenkins Pipeline Name**: BackEnd_Pipeline
 
-Jenkins Pipeline URL: http://149.165.170.222:8080/job/BackEnd_Pipeline/
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/BackEnd_Pipeline/
 
-Test URL: http://149.165.170.57:3001/
+**Test URL**: http://149.165.170.57:3001/
 
-Purpose: This server is built using the NodeJS Express Framework. It involves fetching data stored on the mongo databases received from the cron jobs. It also facilitates image management from the Media management microservice. This is the only point of contact for the front end of the application to fetch and send data.
+**Purpose**: This server is built using the NodeJS Express Framework. It involves fetching data stored on the mongo databases received from the cron jobs. It also facilitates image management from the Media management microservice. This is the only point of contact for the front end of the application to fetch and send data.
 ****
 
 ### Media Service
-Branch URL: https://github.com/airavata-courses/Gateway-Falcons/tree/media-service
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/media-service
 
-Jenkins Pipeline Name: Java Pipeline 
+**Jenkins Pipeline Name**: Java Pipeline 
 
-Jenkins Pipeline URL: http://149.165.170.222:8080/job/Java%20Pipeline/
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Java%20Pipeline/
 
-Test URL: http://149.165.168.128:8081/greeting
+**Test URL**: http://149.165.168.128:8081/greeting
 
-Purpose: This microservice is built using Java Spring Boot. It is responsible for fetching and storing images on our cloud provider (Cloudinary).
+**Purpose**: This microservice is built using Java Spring Boot. It is responsible for fetching and storing images on our cloud provider (Cloudinary).
 
 ***
 
 ### Fitness Service
-Branch URL: https://github.com/airavata-courses/Gateway-Falcons/tree/fitness-service
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/fitness-service
 
-Jenkins Pipeline Name: FitnessPipeline
+**Jenkins Pipeline Name**: FitnessPipeline
 
-Jenkins Pipeline URL: http://149.165.170.222:8080/job/FitnessPipeline/
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/FitnessPipeline/
 
-Test URL: http://149.165.169.72:5001/get 
+**Test URL**: http://149.165.169.72:5001/get 
 
-Purpose: 
+**Purpose**: 
 
 ***
 ### Diet Service
-Branch URL: https://github.com/airavata-courses/Gateway-Falcons/tree/
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/diet-service
 
-diet-service
+**Jenkins Pipeline Name**: Dietpipeline
 
-Jenkins Pipeline Name: Dietpipeline
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Dietpipeline/
 
-Jenkins Pipeline URL: http://149.165.170.222:8080/job/Dietpipeline/
+**Test URL**: http://149.165.169.72:5000/add
 
-Test URL: http://149.165.169.72:5000/add
-
-Purpose: 
+**Purpose**: 
 ***
 
 ### Front End
 
-Branch URL: https://github.com/airavata-courses/Gateway-Falcons/tree/react-ui
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/react-ui
 
-Jenkins Pipeline Name: Front_End_Pipeline
+**Jenkins Pipeline Name**: Front_End_Pipeline
 
-Jenkins Pipeline URL: http://149.165.170.222:8080/job/Front_End_Pipeline/
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Front_End_Pipeline/
 
-Test URL: http://149.165.170.161:3000
+**Test URL**: http://149.165.170.161:3000
 
-Purpose: This is the front end of the application which displays all the integrated output of the application
+**Purpose**: This is the front end of the application which displays all the integrated output of the application
 
 
 We have also built a separate pipeline which can run all the individual pipelines and deploy the complete project on their respective production servers servers
