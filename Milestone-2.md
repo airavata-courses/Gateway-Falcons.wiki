@@ -32,6 +32,7 @@ We installed Zookeeper in standalone mode. After installation, we tried to creat
 ## Improvements from Project 1
 
 We worked on the front end to make it more user-friendly. We also improved diet and fitness microservices to increase security.
+The project need not be manually installed on one machine to be able to work completely. We have embraced the distributed systems architecture to enhance the project's scalability and availability. 
 
 ## Steps to run the project
  
@@ -141,6 +142,12 @@ We are using some third-party APIs which require to store data manually before u
 ***
 ### JetStreams Instance Setup issues
 
-We faced multiple issues while accessing different instances on JetStream which included completely getting logged out of the Ubuntu Instance 2 times and having to re-run and setup the environment favourable for the development and production purposes. 
+We faced multiple issues while accessing different instances on JetStream which included completely getting logged out of the Ubuntu Instance 2 times and having to re-run and set up the environment favorable for the development and production purposes. 
 
+TODO for future milestones:
+* We plan to add multiple features for displaying more and more biker's data while he is cycling across the country. This includes the following information:
+* Live Location showing his exact location on an interactive map
+* Current and past Heart Rate activity
+* His recent biking activities along with maps
+* User portal to support and connect with the bikers
 
