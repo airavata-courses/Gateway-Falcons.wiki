@@ -41,7 +41,22 @@ The goal of this project is to provide a standalone application for people who e
 4. Donate and help fund the journey
 
 
+## Available endpoints
+```
+/home
 
+/live
+
+/location
+
+/data/diet
+
+/data/media
+
+/data/fitness
+
+/about
+```
 
 ## Contacts
 Feel free to reach out to us with any questions or comments
