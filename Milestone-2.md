@@ -85,7 +85,7 @@ Jenkins Pipeline Name: FitnessPipeline
 
 Jenkins Pipeline URL: http://149.165.170.222:8080/job/FitnessPipeline/
 
-Test URL:
+Test URL: http://149.165.169.72:5001/get 
 
 Purpose: 
 
@@ -99,7 +99,7 @@ Jenkins Pipeline Name: Dietpipeline
 
 Jenkins Pipeline URL: http://149.165.170.222:8080/job/Dietpipeline/
 
-Test URL: 
+Test URL: http://149.165.169.72:5000/add
 
 Purpose: 
 ***
