@@ -21,29 +21,27 @@ We created 6 Jetstream instances as follow:
 5. Main application server
 6. React UI server
 
-We have created single pipeline for each service to build and test. Each pipeline is built using scripted pipeline which includes try-catch to ensure that the builds can be compiled and executed successfully on the Jenkins server. This prevents failed builds from being deployed on the production server. We saved server ip in Jenkins environment variable to make scripts reuseble. 
+We have created a single pipeline for each service to build and test. Each pipeline is built using scripted pipeline which includes try-catch to ensure that the builds can be compiled and executed successfully on the Jenkins server. This prevents failed builds from being deployed on the production server. We saved server ip in Jenkins environment variable to make scripts reusable. 
 
 Each pipeline runs automatically when a commit is pushed to the respective branch. We perform poll SCM which checks for update every minute.
  
 ### Service registry and discovery using Zookeeper
 
-After installing zookeeper on the server, we tried
+After installing Zookeeper on the server, we tried to create a Zookeeper REST application using zookeeper discovery package in java. But we faced some issues that we weren't able to resolve. We researched about Curator in Java and kazoo in python. We decided to implement the Zookeeper rest application in python using flask and kazoo. We created RegisterApplication(register_service branch) to register and deregister service. This application will be installed on each service to register and deregister itself.
 
-
- 
 ## Improvements from Project 1
 
-We worked on the front end to make it more user friendly. We also improved diet and fitness microservices to increase the security.
+We worked on the front end to make it more user-friendly. We also improved diet and fitness microservices to increase security.
 
 ## Steps to run the project
-
-* Jenkins Server is running at http://149.165.156.198:8080 (Please mail us for username and password).
-* Add dummy commit to check develop branch to run Jenkins pipeline (pipeline names correspond to branch names)
-* UI can be accessed on http://149.165.157.231:3000/
-* To Deploy services to new service Environment variable needs to be changed on Jenkins server. 
+ 
 
 
 ## Challenges faced
 
 Front-end 
 ***
+### Deployment Issue
+We are using some third-party APIs which require to store data manually before using the API to fetch request. While automating the deployment, we were facing issues to provide the input to the script. We fixed this issue by using except script.
+
+
