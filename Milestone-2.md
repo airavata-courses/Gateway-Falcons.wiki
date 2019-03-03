@@ -126,9 +126,9 @@ Development Branches are as follows:
 
 We have also built a separate pipeline which can run all the individual pipelines and deploy the complete project on their respective production servers servers
 
-Jenkins Pipeline Name: Deploy_Application
+**Jenkins Pipeline Name**: Deploy_Application
 
-Jenkins Pipeline URL: http://149.165.170.222:8080/job/deploy_application/
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/deploy_application/
 
 
 
