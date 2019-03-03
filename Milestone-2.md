@@ -27,7 +27,7 @@ Each pipeline runs automatically when a commit is pushed to the respective branc
  
 ### Service registry and discovery using Zookeeper
 
-After installing Zookeeper on the server, we tried to create a Zookeeper REST application using zookeeper discovery package in java. But we faced some issues that we weren't able to resolve. We researched about Curator in Java and kazoo in python. We decided to implement the Zookeeper rest application in python using flask and kazoo. We created RegisterApplication(register_service branch) to register and deregister service. This application will be installed on each service to register and deregister itself.
+We installed Zookeeper in standalone mode. After installation, we tried to create a Zookeeper REST application using zookeeper discovery package in java. But we faced some issues that we weren't able to resolve. We researched about Curator in Java and kazoo in python. We decided to implement the Zookeeper rest application in python using flask and kazoo. We created RegisterApplication(register_service branch) to register and deregister service. This application will be installed on each service to register and deregister itself.
 
 ## Improvements from Project 1
 
@@ -50,9 +50,12 @@ Jenkins Pipeline Name: ZookeeperPipeline
 
 Jenkins Pipeline URL: http://149.165.170.222:8080/job/ZookeeperPipeline/
 
-Test URL:
+Test URL: http://149.165.157.75:5000/getservice 
+          Post request: {"servicePath":"falcons/services/servicename"}
+          e.g.  {"servicePath":"falcons/services/media"}
 
-Purpose: 
+Purpose: Zookeeper is installed on this server. This pipeline is used to deploy the zookeeper REST API application in python. This application is used by other microservices to register or deregister itself. React-UI uses this application to get the IP address of each service.
+
 ****
 ### Backend Server
 
@@ -66,6 +69,7 @@ Test URL: http://149.165.170.57:3001/
 
 Purpose: This server is built using the NodeJS Express Framework. It involves fetching data stored on the mongo databases received from the cron jobs. It also facilitates image management from the Media management microservice. This is the only point of contact for the front end of the application to fetch and send data.
 ****
+
 ### Media Service
 Branch URL: https://github.com/airavata-courses/Gateway-Falcons/tree/media-service
 
@@ -78,6 +82,7 @@ Test URL: http://149.165.168.128:8081/greeting
 Purpose: This microservice is built using Java Spring Boot. It is responsible for fetching and storing images on our cloud provider (Cloudinary).
 
 ***
+
 ### Fitness Service
 Branch URL: https://github.com/airavata-courses/Gateway-Falcons/tree/fitness-service
 
@@ -103,6 +108,7 @@ Test URL: http://149.165.169.72:5000/add
 
 Purpose: 
 ***
+
 ### Front End
 
 Branch URL: https://github.com/airavata-courses/Gateway-Falcons/tree/react-ui
@@ -119,13 +125,14 @@ Purpose: This is the front end of the application which displays all the integra
 We have also built a separate pipeline which can run all the individual pipelines and deploy the complete project on their respective production servers servers
 
 
-
 ## Challenges faced
 
 Front-end 
 ***
 ### Deployment Issue
 We are using some third-party APIs which require to store data manually before using the API to fetch request. While automating the deployment, we were facing issues to provide the input to the script. We fixed this issue by using except script.
+
+
 Jenkins Pipeline Name: Deploy_Application
 Jenkins Pipeline URL: http://149.165.170.222:8080/job/deploy_application/
 
