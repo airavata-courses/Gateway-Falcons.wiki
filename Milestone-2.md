@@ -7,7 +7,7 @@ Please refer [Home](https://github.com/airavata-courses/Gateway-Falcons/wiki)
 *  CI/CD using Apache Jenkins
 *  Service registry and discovery using Zookeeper
 
-# Revamped UI
+### Revamped UI
 
 To improve user experience we modified the front end. 
 
@@ -43,7 +43,7 @@ Development Branches are as follows:
 
 ### Zookeeper Service Discovery: 
 
-***Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/service-discovery
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/service-discovery
 
 **Jenkins Pipeline Name**: ZookeeperPipeline
 
