@@ -13,27 +13,56 @@ Please refer [Home](https://github.com/airavata-courses/Gateway-Falcons/wiki)
 *  Added ECG, Sleep data and other additional tracking information on the website
 *  Revamped the look and feel of the website 
 
-Detailed Information
+##Detailed Information
+
 ### Containerized each  microservice service using Docker 
 
-All the microservices were containerized using Docker and stored on DockerHub. These containers had all the configuration and secret files setup to ensure plug and play funcionality on the Kubernetes service
+All the microservices were containerized using Docker and stored on DockerHub. These containers had all the configuration and secret files setup to ensure plug and play functionality on the Kubernetes service
 
 ### Setup Kubernetes Master-Slave integration
 
-We setup a Kubernetes cluster on a quad 
+* We created a Kubernetes cluster. The master was setup on an Ubuntu 16.04 Quad flavor instance.
+* We also setup 2 slave Kubeternes machines to run the containers in its pods.
+* Kubernetes master handled the deploying of containers and the replicas on the slave nodes.
+
 ### CI/CD using Apache Jenkins to build, test and deploy containers on Kubernetes Master
+
+Apache Jenkins runs a build whenever there is a new commit to the microservice's branch, where the following steps are performed 
+1. Clone the latest code
+2. Install the necessary packages
+3. Test the code
+4. If tests failed, return Failure as Build Status
+5. Generate a new Docker container
+6. Push the container to DockerHub
+7. Deploy the new container on Kubernetes Server
+8. Return Successful Build Status
 
 ### Performed fault tolerance steps using Kube Monkey (Kubernetes variant of Chaos Monkey) 
 
+The work of Kube-Monkey is to terminate the pods randomly to see the effect of load balancing of the Kubernetes system
+If we see the Kube monkey logs, we notice that it randomly kills different pods in the whitelisted namespaces at a scheduled time or periodic intervals. 
+Kubernetes master then deploys new containers to ensure that the count of replicas is maintained
+We can see the pods tables to understand that even before SIGTERM command is executed at the cluster i.e. the pods are killed, the new pod is already building and ready to accept the requests received by the microservice. 
+
 ### Added live location tracking functionality
+A python scraper is written which runs every 1-2 mins scraping all the necessary information from the bike computing live tracking website. This is done, as no official API is provided for the developers to consume information. The information is stored on mLab's mongo database which is shown on the website and might be used for research
+
 [Tyler]
+
 ### Setup Cron jobs which call the services periodically
+
 [Praneta]
+
 ### Perform load balancing testing on each microservice using JMeter
+
 [Praneta]
+
 ### Added ECG, Sleep data and other additional tracking information on the website
+
 [Tyler]
+
 ### Revamped the look and feel of the website 
+
 [Tyler]
 
 
@@ -183,10 +212,4 @@ We are using some third-party APIs which require to store data manually before u
 
 We faced multiple issues while accessing different instances on JetStream which included completely getting logged out of the Ubuntu Instance 2 times and having to re-run and set up the environment favorable for the development and production purposes. 
 
-## TODO for future milestones:
-* We plan to add multiple features for displaying more and more biker's data while he is cycling across the country. This includes the following information:
-* Live Location showing his exact location on an interactive map
-* Current and past Heart Rate activity
-* His recent biking activities along with maps
-* User portal to support and connect with the bikers
 
