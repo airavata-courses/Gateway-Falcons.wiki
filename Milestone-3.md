@@ -81,7 +81,7 @@ We created 6 Jetstream instances as follow:
 5. Main application server
 6. React UI server
 
-We have created a single pipeline for each service to build and test. Each pipeline is built using scripted pipeline which includes try-catch to ensure that the builds can be compiled and executed successfully on the Jenkins server. This prevents failed builds from being deployed on the production server. We saved server ip in Jenkins environment variable to make scripts reusable. 
+We have created a single pipeline for each service to build and test. Each pipeline is built using scripted pipeline which includes try-catch to ensure that the builds can be compiled and executed successfully on the Jenkins server. This prevents failed builds from being deployed on the production server. We saved server IP in Jenkins environment variable to make scripts reusable. 
 
 Each pipeline runs automatically when a commit is pushed to the respective branch. We perform poll SCM which checks for update every minute.
  
@@ -99,25 +99,19 @@ We installed Zookeeper in standalone mode. After installation, we tried to creat
  
 * Jenkins Server: http://149.165.170.222:8080 (Credentials have been mailed to the peer reviewers and AIs)
 
-* Insert a dummy commit in the following branches to see the Jenkins pipeline build, test on the development server and deploy on their respective production servers
+* Check KubeMonkey logs to see different microservices being terminated and check deployment logs to see how the respective pods were killed and new pods were spawned almost immediately.
 
 ## Development Branches are as follows:
 
-### Zookeeper Service Discovery
+### DevOps 
 
-**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/service-discovery
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/dev-ops
 
-**Jenkins Pipeline Name**: ZookeeperPipeline
-
-**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/ZookeeperPipeline/
-
-**Test URL**: http://149.165.157.75:5000/getservice 
-          Post request: {"servicePath":"falcons/services/servicename"}
-          e.g.  {"servicePath":"falcons/services/media"}
-
-**Purpose**: Zookeeper is installed on this server. This pipeline is used to deploy the zookeeper REST API application in python. This application is used by other microservices to register or deregister itself. React-UI uses this application to get the IP address of each service.
+**Purpose**: This branch contains all the different YAML files which were used for the deployment of different microservices including the front-end. It also contains configuration maps and deployment files for Kube Monkey which performs load balancing testing on the system
 
 ****
+
+
 ### Backend Server
 
 **Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/server-dev
@@ -166,7 +160,7 @@ We installed Zookeeper in standalone mode. After installation, we tried to creat
 
 **Test URL**: http://149.165.169.72:5000/add
 
-**Purpose**: This microservice is developed in Python using the Flask framework. It runs as a cron job which fetches the latest diet data from MyFitnessPal database. The data includes the amount of calories, nutritional information and the food items.
+**Purpose**: This microservice is developed in Python using the Flask framework. It runs as a cron job which fetches the latest diet data from the MyFitnessPal database. The data includes the number of calories, nutritional information, and food items.
 
 ***
 
@@ -198,12 +192,12 @@ We have also built a separate pipeline which can run all the individual pipeline
 
 **Front-end**
 
-In working with a real a client the back and forth design process was found to be very time-consuming and difficult. In the end we took a step back and found a theme layout that we suggested and eventually agreed upon.
+In working with a real client the back and forth design process were found to be very time-consuming and difficult. In the end, we took a step back and found a theme layout that we suggested and eventually agreed upon.
 
-The theme integration also took some time as it was not built specifically for our framework, there was a lot of re-factoring and customization of components in order to "fit the pieces together" of the larger puzzle.
+The theme integration also took some time as it was not built specifically for our framework, there was a lot of refactoring and customization of components in order to "fit the pieces together" of the larger puzzle.
 
 
-After this we worked with the client to make quick mockups and reuse a lot of previously built pages and components to speed up the development process. We also encouraged the client to find samples of tools, widgets, etc. of related projects to either draw inspiration or directly incorporate into the project.
+After this, we worked with the client to make quick mockups and reuse a lot of previously built pages and components to speed up the development process. We also encouraged the client to find samples of tools, widgets, etc. of related projects to either draw inspiration or directly incorporate into the project.
 
 ***
 ### Deployment Issue
