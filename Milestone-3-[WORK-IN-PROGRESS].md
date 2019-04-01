@@ -122,23 +122,37 @@ We created the Docker containers as follow:
 
 **Jenkins Pipeline URL**: http://149.165.170.222:8080/job/BackEnd_Pipeline/
 
-**Test URL**: http://149.165.170.57:3001/
+**Test URL**: http://149.165.168.185:30032/
 
 **Purpose**: This server is built using the NodeJS Express Framework. It involves fetching data stored on the mongo databases received from the cron jobs. It also facilitates image management from the Media management microservice. This is the only point of contact for the front end of the application to fetch and send data.
+
 ****
+### Backend Data Microservice
 
-### Media Service
-**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/media-service
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/server-dev
 
-**Jenkins Pipeline Name**: Java Pipeline 
+**Jenkins Pipeline Name**: BackEnd_Pipeline
 
-**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Java%20Pipeline/
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/BackEnd_Pipeline/
 
-**Test URL**: http://149.165.168.128:8081/greeting
+**Test URL**: http://149.165.168.185:30072/
 
-**Purpose**: This microservice is built using Java Spring Boot. It is responsible for fetching and storing images on our cloud provider (Cloudinary).
+**Purpose**: This microservice transmits the data from database and sends it to the backend server. It is created to prevent the bottleneck creation on the backend server and avoid single point of failure on backend server.
 
-***
+****
+### Backend Dropbox
+
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/server-dev
+
+**Jenkins Pipeline Name**: BackEnd_Pipeline
+
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/BackEnd_Pipeline/
+
+**Test URL**: http://149.165.168.185:30092/ [Tyler]
+
+**Purpose**: [Tyler]
+
+****
 
 ### Fitness Service
 **Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/fitness-service
@@ -147,7 +161,7 @@ We created the Docker containers as follow:
 
 **Jenkins Pipeline URL**: http://149.165.170.222:8080/job/FitnessPipeline/
 
-**Test URL**: http://149.165.169.72:5001/get 
+**Test URL**: http://149.165.168.185:30062/get 
 
 **Purpose**: This microservice is developed in Python using the Flask framework. It runs as a cron job which fetches the latest diet data from Strava API. The data includes the outdoor activities performed recently by the user which can be Biking, Running, etc.
 
@@ -162,7 +176,23 @@ We created the Docker containers as follow:
 
 **Test URL**: http://149.165.169.72:5000/add
 
+[Praneta]
+
 **Purpose**: This microservice is developed in Python using the Flask framework. It runs as a cron job which fetches the latest diet data from the MyFitnessPal database. The data includes the number of calories, nutritional information, and food items.
+
+***
+
+### Fitbit Sleep Tracker
+[Praneta]
+**Branch URL**: 
+
+**Jenkins Pipeline Name**: 
+
+**Jenkins Pipeline URL**: 
+
+**Test URL**: http://149.165.168.185:30052/getsleep
+
+**Purpose**: 
 
 ***
 
@@ -174,11 +204,12 @@ We created the Docker containers as follow:
 
 **Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Front_End_Pipeline/
 
-**Test URL**: http://149.165.170.161:3000
+**Test URL**: http://149.165.168.185:30042/
 
 **Purpose**: This is the front end of the application which displays all the integrated output of the application
 
 ***
+
 
 ### Deploy Complete Application
 
