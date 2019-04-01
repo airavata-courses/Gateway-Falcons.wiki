@@ -174,9 +174,8 @@ We created the Docker containers as follow:
 
 **Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Dietpipeline/
 
-**Test URL**: http://149.165.169.72:5000/add
+**Test URL**: http://149.165.168.185:30082/add
 
-[Praneta]
 
 **Purpose**: This microservice is developed in Python using the Flask framework. It runs as a cron job which fetches the latest diet data from the MyFitnessPal database. The data includes the number of calories, nutritional information, and food items.
 
