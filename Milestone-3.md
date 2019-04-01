@@ -1,7 +1,7 @@
 ## Revised architecture diagram and user stories
 Please refer [Home](https://github.com/airavata-courses/Gateway-Falcons/wiki)
 
-## Task accomplished
+## Task accomplished in this milestone
 
 *  Containerized each service using Docker 
 *  Setup Kubernetes Master-Slave integration
@@ -12,6 +12,30 @@ Please refer [Home](https://github.com/airavata-courses/Gateway-Falcons/wiki)
 *  Perform load balancing testing on each microservice using JMeter
 *  Added ECG, Sleep data and other additional tracking information on the website
 *  Revamped the look and feel of the website 
+
+Detailed Information
+### Containerized each  microservice service using Docker 
+
+All the microservices were containerized using Docker and stored on DockerHub. These containers had all the configuration and secret files setup to ensure plug and play funcionality on the Kubernetes service
+
+### Setup Kubernetes Master-Slave integration
+
+We setup a Kubernetes cluster on a quad 
+### CI/CD using Apache Jenkins to build, test and deploy containers on Kubernetes Master
+
+### Performed fault tolerance steps using Kube Monkey (Kubernetes variant of Chaos Monkey) 
+
+### Added live location tracking functionality
+[Tyler]
+### Setup Cron jobs which call the services periodically
+[Praneta]
+### Perform load balancing testing on each microservice using JMeter
+[Praneta]
+### Added ECG, Sleep data and other additional tracking information on the website
+[Tyler]
+### Revamped the look and feel of the website 
+[Tyler]
+
 
 ### Revamped UI
 
