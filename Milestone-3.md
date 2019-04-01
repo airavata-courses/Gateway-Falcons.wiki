@@ -32,6 +32,7 @@ Apache Jenkins runs a build whenever there is a new commit to the microservice's
 2. Install the necessary packages
 3. Test the code
 4. If tests failed, return Failure as Build Status
+4. If tests pass, perform the deployment steps
 5. Generate a new Docker container
 6. Push the container to DockerHub
 7. Deploy the new container on Kubernetes Server
