@@ -13,7 +13,7 @@ Please refer [Home](https://github.com/airavata-courses/Gateway-Falcons/wiki)
 *  Added ECG, Sleep data and other additional tracking information on the website
 *  Revamped the look and feel of the website 
 
-##Detailed Information
+## Detailed Information
 
 ### Containerized each  microservice service using Docker 
 
