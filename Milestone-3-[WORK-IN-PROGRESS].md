@@ -97,9 +97,12 @@ We installed Zookeeper in standalone mode. After installation, we tried to creat
 
 ## Steps to run the project
  
+
 * Jenkins Server: http://149.165.170.222:8080 (Credentials have been mailed to the peer reviewers and AIs)
 
 * Check KubeMonkey logs to see different microservices being terminated and check deployment logs to see how the respective pods were killed and new pods were spawned almost immediately.
+
+* Check Kubernetes Dashboard
 
 ## Development Branches are as follows:
 
@@ -190,21 +193,27 @@ We have also built a separate pipeline which can run all the individual pipeline
 
 ## Challenges faced
 
+**Dockerizing**
+Each microservice was in a different programming language, we had to try different ways to build them to a container and deploy them to container along with the necessary credentials, configuration files and important information.  
+
+**Kubernetes Setup**
+We faced a lot of issues while setting up the Kubernetes cluster especially while adding slaves to the cluster. We had to start from scratch to get it working. 
+
+**Kube Monkey**
+We couldn't find enough documentation for Kube Monkey so faced a little difficulty while setting up the kube monkey, analyzing its actions and understanding its working.
+
+
 **Front-end**
 
-In working with a real client the back and forth design process were found to be very time-consuming and difficult. In the end, we took a step back and found a theme layout that we suggested and eventually agreed upon.
+[Tyler]
 
-The theme integration also took some time as it was not built specifically for our framework, there was a lot of refactoring and customization of components in order to "fit the pieces together" of the larger puzzle.
+**JMeter**
 
+[Praneta]
 
-After this, we worked with the client to make quick mockups and reuse a lot of previously built pages and components to speed up the development process. We also encouraged the client to find samples of tools, widgets, etc. of related projects to either draw inspiration or directly incorporate into the project.
+**Cron Job container setup**
+[Praneta]
 
 ***
-### Deployment Issue
-We are using some third-party APIs which require to store data manually before using the API to fetch request. While automating the deployment, we were facing issues to provide the input to the script. We fixed this issue by using except script.
-***
-### JetStreams Instance Setup issues
-
-We faced multiple issues while accessing different instances on JetStream which included completely getting logged out of the Ubuntu Instance 2 times and having to re-run and set up the environment favorable for the development and production purposes. 
 
 
