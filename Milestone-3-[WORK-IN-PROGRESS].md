@@ -27,7 +27,8 @@ All the microservices were containerized using Docker and stored on DockerHub. T
 
 ### CI/CD using Apache Jenkins to build, test and deploy containers on Kubernetes Master
 
-Apache Jenkins runs a build whenever there is a new commit to the microservice's branch, where the following steps are performed 
+
+Apache Jenkins runs a build whenever there is a new commit pushed to the microservice's branch, where the following steps are performed 
 1. Clone the latest code
 2. Install the necessary packages
 3. Test the code
@@ -73,21 +74,19 @@ To improve user experience we modified the front end.
 
 ### CI/CD using Jenkins
 
-We created 6 Jetstream instances as follow:
-1. Apache Jenkins server
-2. Zookeeper and zookeeper API gateway server
-3. Diet and fitness microservices
-4. Media microservices
-5. Main application server
-6. React UI server
+We created the Docker containers as follow:
+1. Backend Data Fetch Microservice
+2. Backend Dropbox Microservice
+3. React UI 
+4. Diet Microservice 
+5. Fitness Microservice
+6. Backend Express Server
+7. Kube Monkey
+8. Fitbit Sleep Tracking Microservice
 
-We have created a single pipeline for each service to build and test. Each pipeline is built using scripted pipeline which includes try-catch to ensure that the builds can be compiled and executed successfully on the Jenkins server. This prevents failed builds from being deployed on the production server. We saved server IP in Jenkins environment variable to make scripts reusable. 
+[Praneta]
+[Tyler]
 
-Each pipeline runs automatically when a commit is pushed to the respective branch. We perform poll SCM which checks for update every minute.
- 
-### Service registry and discovery using Zookeeper
-
-We installed Zookeeper in standalone mode. After installation, we tried to create a Zookeeper REST application using zookeeper discovery package in java. But we faced some issues that we weren't able to resolve. We researched about Curator in Java and kazoo in python. We decided to implement the Zookeeper rest application in python using flask and kazoo. We created RegisterApplication(register_service branch) to register and deregister service. This application will be installed on each service to register and deregister itself.
 
 ## Improvements from Project 1
 
