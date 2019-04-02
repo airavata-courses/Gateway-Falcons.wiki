@@ -65,7 +65,7 @@ e.g. Results for fitbit service for 5000 requests on 3 instances.
 ---
 Graph Result
 ![Graph](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/Graph%20Results_5000_3.png)
-***
+---
 Response code for second for 5000 requests
 ![Response code](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/jp%40gc%20-%20Response%20Codes%20per%20Second.png)
 
@@ -92,18 +92,18 @@ We could not process more requests because of Java Heap limitation. From this ta
 
 ---
 
-To improve the throughput, we decided to do vertical scaling. We increased the instances from 3 to 5. We performed similar load testing for 5 instances.
+To improve throughput, we decided to do vertical scaling. We increased the instances from 3 to 5. We performed similar load testing for 5 instances.
 
 Graph Result
 ![Graph](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/Graph%20Results_5000_5.png)
-***
+---
 Response code for second for 5000 requests
 ![Response code](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/jp%40gc%20-%20Response%20Codes%20per%20Second_5000_5.png)
 
 Response code for second for 15000 requests
 ![15000 request](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/jp%40gc%20-%20Response%20Codes%20per%20Second_15000_5.png)
 
-From these two graphs, we can conclude that server process requests most of the time successfully.
+From these two graphs, we can conclude that the server process requests most of the time successfully.
 
 ---
 Server hit per second for 5000 requests
@@ -303,7 +303,7 @@ We couldn't find enough documentation for Kube Monkey so faced a little difficul
 
 **JMeter**
 
-In JMeter, we faced memory issue to execute test plan with higher number of requests. We modified the heap size to resolve this issue.
+In JMeter, we faced a memory issue to execute test plan with a higher number of requests. We modified the heap size to resolve this issue.
 
 ***
 
