@@ -80,11 +80,6 @@ Server hit per second for 5000 requests
 Server hit per second for 15000 requests
 ![server hit for 15000](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/jp%40gc%20-%20Response%20Codes%20per%20Second_15000.png)
 
-### 
-
-| Requests| Error Rate (%) | Throughput(per second)  |
-|:--:        |:---:|:---:|:---:|
-
 
 ### Summary Results for 3 instances:
 |   Requests	|  Error Rate (%) |  Throughput(per second) 	|
@@ -94,7 +89,9 @@ Server hit per second for 15000 requests
 |         15000  |  26.45 | 282.8  | 
 
 We could not process more requests because of Java Heap limitation. From this table, we can see that system could process around 15000 requests with 26.45% error rate.
+
 ---
+
 To improve the throughput, we decided to do vertical scaling. We increased the instances from 3 to 5. We performed similar load testing for 5 instances.
 
 Graph Result
