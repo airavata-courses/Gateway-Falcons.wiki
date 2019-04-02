@@ -53,11 +53,77 @@ A python scraper is written which runs every 1-2 mins scraping all the necessary
 
 ### Setup Cron jobs which call the services periodically
 
-[Praneta]
+We created cron jobs to save data like fitness, diet, location into the database periodically. This will make sure that updated data is available for users to view. Each microservice has its own cron jobs. Cron jobs are deployed on the separate machine by Jenkins pipeline.
 
 ### Perform load balancing testing on each microservice using JMeter
 
-[Praneta]
+We performed load balancing testing on each microservices as well as on frontend. Initially, We created test plan for 3 instances of the service. We measured the throughput against 5000,10000,15000 requests with 10 seconds as ramp-up time. 
+
+e.g. Results for fitbit service for 5000 requests on 3 instances.
+
+![Summary Report](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/Summary%20Report_5000_3.png)
+---
+Graph Result
+![Graph](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/Graph%20Results_5000_3.png)
+***
+Response code for second for 5000 requests
+![Response code](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/jp%40gc%20-%20Response%20Codes%20per%20Second.png)
+
+Response code for second for 15000 requests
+![15000 request](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/jp%40gc%20-%20Response%20Codes%20per%20Second_15000.png)
+
+From these two graphs, we can conclude that server process requests most of the time successfully.
+
+---
+Server hit per second for 5000 requests
+![server hit](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/jp%40gc%20-%20Hits%20per%20Second.png)
+Server hit per second for 15000 requests
+![server hit for 15000](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/jp%40gc%20-%20Response%20Codes%20per%20Second_15000.png)
+
+### 
+
+| Requests| Error Rate (%) | Throughput(per second)  |
+|:--:        |:---:|:---:|:---:|
+
+
+### Summary Results for 3 instances:
+|   Requests	|  Error Rate (%) |  Throughput(per second) 	|
+|:--:	|:---:	|:---:	|
+|         5000   | 0.64  |    185.5  |
+|         10000  |14.3   |    265.5  |
+|         15000  |  26.45 | 282.8  | 
+
+We could not process more requests because of Java Heap limitation. From this table, we can see that system could process around 15000 requests with 26.45% error rate.
+---
+To improve the throughput, we decided to do vertical scaling. We increased the instances from 3 to 5. We performed similar load testing for 5 instances.
+
+Graph Result
+![Graph](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/Graph%20Results_5000_5.png)
+***
+Response code for second for 5000 requests
+![Response code](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/jp%40gc%20-%20Response%20Codes%20per%20Second_5000_5.png)
+
+Response code for second for 15000 requests
+![15000 request](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/jp%40gc%20-%20Response%20Codes%20per%20Second_15000_5.png)
+
+From these two graphs, we can conclude that server process requests most of the time successfully.
+
+---
+Server hit per second for 5000 requests
+![server hit](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/jp%40gc%20-%20Hits%20per%20Second_5000_5.png)
+Server hit per second for 15000 requests
+![server hit for 15000](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/jp%40gc%20-%20Hits%20per%20Second_15000_5.png)
+
+### Summary Results for 5 instances:
+
+|   Requests	|  Error Rate (%) |  Throughput(per second) 	|
+|:--:	|:---:	|:---:	|
+|    5000 	|  0.5 	|   185.5 	|
+|    10000 	|   11.9 	|  249.4 	|
+|    15000	|  25.39 	|   282.8 	|
+
+
+It shows that error rate decreases as number of instances increases.
 
 ### Added ECG, Sleep data and other additional tracking information on the website
 
@@ -82,13 +148,13 @@ We created the Docker containers as follow:
 5. Fitness Microservice
 6. Backend Express Server
 7. Kube Monkey
-8. Fitbit Sleep Tracking Microservice
+8. Fitbit Data Tracking Microservice
 
 [Praneta]
 [Tyler]
 
 
-## Improvements from Project 1
+## Improvements from Project 2
 
 * We worked on the front end to make it more user-friendly. We also improved diet and fitness microservices to increase security.
 * The project need not be manually installed on one machine to be able to work completely and can be accessed from anywhere.
@@ -181,18 +247,20 @@ We created the Docker containers as follow:
 
 ***
 
-### Fitbit Sleep Tracker
+### Fitbit Data Tracker
 [Praneta]
-**Branch URL**: 
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/fitbit-service
 
-**Jenkins Pipeline Name**: 
+**Jenkins Pipeline Name**: Fitbitpipeline
 
-**Jenkins Pipeline URL**: 
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Fitbitpipeline/
 
 **Test URL**: http://149.165.168.185:30052/getsleep
+http://149.165.168.185:30052/getstat
+http://149.165.168.185:30052/getheartrate
 
 **Purpose**: 
-
+This microservice is used to track sleep data, heart rate data and intraday heart rate from Fitbit app. It is developed in python Flask Framework. It runs as a cron job which fetches the latest data from the Fitbit database. 
 ***
 
 ### Front End
@@ -238,10 +306,7 @@ We couldn't find enough documentation for Kube Monkey so faced a little difficul
 
 **JMeter**
 
-[Praneta]
-
-**Cron Job container setup**
-[Praneta]
+In JMeter, we faced memory issue to execute test plan with higher number of requests. We modified the heap size to resolve this issue.
 
 ***
 
