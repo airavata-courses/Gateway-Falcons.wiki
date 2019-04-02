@@ -124,18 +124,18 @@ Server hit per second for 15000 requests
 
 It shows that error rate decreases as number of instances increases.
 
-### Added EEG, Sleep data and other additional tracking information on the website
+### Added Sleep data and other additional tracking information on the website
 
-[Tyler]
+We have added live and historical data from multiple data sets and devices to give a holistic view of the biker's journey.
 
 ### Revamped the look and feel of the website 
 
-[Tyler]
+We have created an Admin-esque feel to the site as well as a friendly interactive viewing portion of the site to provide unique experiences for different types of users.
 
 
 ### Revamped UI
 
-To improve user experience we modified the front end. 
+To improve user experience we modified the front end by integrating an advanced material theme called Architect.
 
 ### CI/CD using Jenkins
 
@@ -305,7 +305,7 @@ We couldn't find enough documentation for Kube Monkey so faced a little difficul
 
 **Front-end**
 
-[Tyler]
+Learning and eventually  customizing layouts as per the clients based on the new theme.
 
 **JMeter**
 
