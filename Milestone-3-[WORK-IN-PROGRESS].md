@@ -63,10 +63,12 @@ e.g. Results for fitbit service for 5000 requests on 3 instances.
 
 ![Summary Report](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/Summary%20Report_5000_3.png)
 ---
-Graph Result
+### Graph Result
 ![Graph](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/Graph%20Results_5000_3.png)
 ---
-Response code for second for 5000 requests
+#### Response code for second
+
+For 5000 requests
 ![Response code](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/jp%40gc%20-%20Response%20Codes%20per%20Second.png)
 
 Response code for second for 15000 requests
