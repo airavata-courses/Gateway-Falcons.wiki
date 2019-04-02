@@ -124,7 +124,7 @@ Server hit per second for 15000 requests
 
 It shows that error rate decreases as number of instances increases.
 
-### Added ECG, Sleep data and other additional tracking information on the website
+### Added EEG, Sleep data and other additional tracking information on the website
 
 [Tyler]
 
@@ -213,9 +213,13 @@ We created the Docker containers as follow:
 
 **Jenkins Pipeline URL**: http://149.165.170.222:8080/job/BackEnd_Pipeline/
 
-**Test URL**: http://149.165.168.185:30092/ [Tyler]
+**Test URL**: http://149.165.168.185:30092/ 
 
-**Purpose**: [Tyler]
+**Purpose**: This automatically (via a cron job) pulls in the respective data sets from various devices to be added to the DB:
+
+* blood pressure data 
+* cardio mood data
+
 
 ****
 
