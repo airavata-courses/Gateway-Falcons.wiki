@@ -49,7 +49,6 @@ We can see the pods tables to understand that even before SIGTERM command is exe
 ### Added live location tracking functionality
 A python scraper is written which runs every 1-2 mins scraping all the necessary information from the bike computing live tracking website. This is done, as no official API is provided for the developers to consume information. The information is stored on mLab's mongo database which is shown on the website and might be used for research
 
-[Tyler]
 
 ### Setup Cron jobs which call the services periodically
 
@@ -148,9 +147,6 @@ We created the Docker containers as follow:
 6. Backend Express Server
 7. Kube Monkey
 8. Fitbit Data Tracking Microservice
-
-[Praneta]
-[Tyler]
 
 
 ## Improvements from Project 2
