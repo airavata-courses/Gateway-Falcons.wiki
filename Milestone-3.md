@@ -56,7 +56,7 @@ We created cron jobs to save data like fitness, diet, location into the database
 
 ### Perform load balancing testing on each microservice using JMeter
 
-We performed load balancing testing on each microservices as well as on frontend. Initially, We created test plan for 3 instances of the service. We measured the throughput against 5000,10000,15000 requests with 10 seconds as ramp-up time. 
+We performed load balancing testing on each microservices as well as on frontend. Initially, We created test plan for 3 instances of the service. We measured the throughput against 5000, 10000, 15000 requests with 10 seconds as ramp-up time. 
 
 e.g. Results for fitbit service for 5000 requests on 3 instances.
 
