@@ -168,7 +168,7 @@ We created the Docker containers as follow:
 
 ### DevOps 
 
-**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/dev-ops
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/dev_ops
 
 **Purpose**: This branch contains all the different YAML files which were used for the deployment of different microservices including the front-end. It also contains configuration maps and deployment files for Kube Monkey which performs load balancing testing on the system
 
