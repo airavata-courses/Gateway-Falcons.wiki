@@ -116,9 +116,9 @@ Server hit per second for 15000 requests
 
 |   Requests	|  Error Rate (%) |  Throughput(per second) 	|
 |:--:	|:---:	|:---:	|
-|    5000 	|  0.5 	|   185.5 	|
+|    5000 	|  0.5 	|   25.9 	|
 |    10000 	|   11.9 	|  249.4 	|
-|    15000	|  25.39 	|   282.8 	|
+|    15000	|  25.39 	|   45.1	|
 
 
 It shows that error rate decreases as number of instances increases.
