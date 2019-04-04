@@ -57,8 +57,10 @@ We created cron jobs to save data like fitness, diet, location into the database
 ### Perform load balancing testing on each microservice using JMeter
 
 We performed load balancing testing on each microservices as well as on frontend. Initially, We created a test plan for 3 instances of the service. We measured the throughput against 5000, 10000, 15000 requests with 10 seconds as ramp-up time. 
+<details>
+  <summary>Results for Fitbit service</summary>
 
-e.g. Results for Fitbit service for 5000 requests on 3 instances.
+   For 5000 requests on 3 instances.
 
 ![Summary Report](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/Summary%20Report_5000_3.png)
 ---
@@ -80,7 +82,7 @@ Server hit per second for 5000 requests
 ![server hit](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/jp%40gc%20-%20Hits%20per%20Second.png)
 Server hit per second for 15000 requests
 ![server hit for 15000](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/jp%40gc%20-%20Response%20Codes%20per%20Second_15000.png)
-
+</details>
 
 ### Summary Results for 3 instances:
 |   Requests	|  Error Rate (%) |  Throughput(per second) 	|
@@ -94,6 +96,9 @@ We could not process more requests because of Java Heap limitation. From this ta
 ---
 
 To improve throughput, we decided to do vertical scaling. We increased the instances from 3 to 5. We performed similar load testing for 5 instances.
+
+<details>
+<summary> For 5 instances </summary>
 
 Graph Result
 ![Graph](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/Graph%20Results_5000_5.png)
@@ -111,6 +116,8 @@ Server hit per second for 5000 requests
 ![server hit](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/jp%40gc%20-%20Hits%20per%20Second_5000_5.png)
 Server hit per second for 15000 requests
 ![server hit for 15000](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/jp%40gc%20-%20Hits%20per%20Second_15000_5.png)
+
+</details>
 
 ### Summary Results for 5 instances:
 
