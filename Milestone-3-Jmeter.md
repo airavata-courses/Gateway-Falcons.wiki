@@ -95,26 +95,53 @@
 <details>
   <summary> Dropbox service (3 Instances , 5000 requests)</summary>
 
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/DropBox/dropbox-3%20instances/backend_graph_5000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/DropBox/dropbox-3%20instances/backend_hits_92_5000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/DropBox/dropbox-3%20instances/backend_rc_92_5000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/DropBox/dropbox-3%20instances/backend_summary_5000.png)
 </details>
 <details>
   <summary> Dropbox service (3 Instances , 10000 requests)</summary>
 
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/DropBox/dropbox-3%20instances/backend_graph_10000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/DropBox/dropbox-3%20instances/backend_hits_92_10000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/DropBox/dropbox-3%20instances/backend_rc_92_10000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/DropBox/dropbox-3%20instances/backend_summary_10000.png)
+
 </details>
+
 <details>
   <summary> Dropbox service (3 Instances , 15000 requests)</summary>
-
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/DropBox/dropbox-3%20instances/backend_graph_15000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/DropBox/dropbox-3%20instances/backend_hits_92_15000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/DropBox/dropbox-3%20instances/backend_rc_92_15000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/DropBox/dropbox-3%20instances/backend_summary_15000.png)
 </details>
 <details>
   <summary> Dropbox service (5 Instances , 5000 requests)</summary>
+
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/DropBox/dropbox-5instances/Graph_5000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/DropBox/dropbox-5instances/hits_5000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/DropBox/dropbox-5instances/rc_5000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/DropBox/dropbox-5instances/summary_5000.png)
 
 </details>
 <details>
   <summary> Dropbox service (5 Instances , 10000 requests)</summary>
 
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/DropBox/dropbox-5instances/Graph_10000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/DropBox/dropbox-5instances/hits_10000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/DropBox/dropbox-5instances/rc_10000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/DropBox/dropbox-5instances/summary_10000.png)
+
 </details>
 <details>
   <summary> Dropbox service (5 Instances , 15000 requests)</summary>
 
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/DropBox/dropbox-5instances/Graph_15000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/DropBox/dropbox-5instances/hits_15000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/DropBox/dropbox-5instances/rc_15000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/DropBox/dropbox-5instances/summary_15000.png)
 </details>
 
 <details>
