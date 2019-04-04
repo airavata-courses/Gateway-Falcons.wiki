@@ -75,7 +75,7 @@ For 5000 requests
 Response code for second for 15000 requests
 ![15000 request](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/jp%40gc%20-%20Response%20Codes%20per%20Second_15000.png)
 
-From these two graphs, we can conclude that server process requests most of the time successfully.
+From these two graphs, we can conclude that the server process requests most of the time successfully.
 
 ---
 Server hit per second for 5000 requests
@@ -84,14 +84,39 @@ Server hit per second for 15000 requests
 ![server hit for 15000](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/jp%40gc%20-%20Response%20Codes%20per%20Second_15000.png)
 </details>
 
-### Summary Results for 3 instances:
+### The throughput/second and error rate for 3 instances of Fitbit Service
+
 |   Requests	|  Error Rate (%) |  Throughput(per second) 	|
 |:--:	|:---:	|:---:	|
 |         5000   | 0.64  |    185.5  |
 |         10000  |14.3   |    265.5  |
 |         15000  |  26.45 | 282.8  | 
 
-We could not process more requests because of Java Heap limitation. From this table, we can see that system could process around 15000 requests with 26.45% error rate.
+### The throughput/second and error rate for 3 instances of Backend Service
+
+|   Requests	|  Error Rate (%) |  Throughput(per second) 	|
+|:--:	|:---:	|:---:	|
+|         5000   | 0.0  |    499.2  |
+|         10000  |0.0   |    991.8  |
+|         15000  |  0.1 | 637.3  | 
+
+### The throughput/second and error rate for 3 instances of DropBox Service
+
+|   Requests	|  Error Rate (%) |  Throughput(per second) 	|
+|:--:	|:---:	|:---:	|
+|         5000   | 0  |    487.0  |
+|         10000  |0   |    824.3  |
+|         15000  |  33.34 | 995.3  | 
+
+### The throughput/second and error rate for 3 instances of Frontend
+
+|   Requests	|  Error Rate (%) |  Throughput(per second) 	|
+|:--:	|:---:	|:---:	|
+|         5000   | 0  |    310.5  |
+|         10000  |6.65   |    265.9  |
+|         15000  |  29.75 | 147.2  | 
+
+To improve the throughput, we can reduce the external HTTP requests. We can also add cache. We could not process more requests because of Java Heap limitation. From all tables, we can see that the system could process around 15000 requests with a 30% error rate.
 
 ---
 
@@ -119,16 +144,40 @@ Server hit per second for 15000 requests
 
 </details>
 
-### Summary Results for 5 instances:
+### The throughput/second and error rate for 5 instances of Fitbit service
 
 |   Requests	|  Error Rate (%) |  Throughput(per second) 	|
 |:--:	|:---:	|:---:	|
-|    5000 	|  0.5 	|   25.9 	|
+|    5000 	|  0.64 	|   223.7 	|
 |    10000 	|   11.9 	|  249.4 	|
-|    15000	|  25.39 	|   45.1	|
+|    15000	|  29.79 	|   416.3	|
+
+### The throughput/second and error rate for 5 instances of Backend service
+
+|   Requests	|  Error Rate (%) |  Throughput(per second) 	|
+|:--:	|:---:	|:---:	|
+|    5000 	|  0 	|   494.2 	|
+|    10000 	|   0 	|   991.8	|
+|    15000	|  0	|   637.3	|
+
+### The throughput/second and error rate for 5 instances of DropBox service
+
+|   Requests	|  Error Rate (%) |  Throughput(per second) 	|
+|:--:	|:---:	|:---:	|
+|    5000 	|  0	|   493.2	|
+|    10000 	|   36.5	|  998.7	|
+|    15000	|  33.33	|   995.1	|
+
+### The throughput/second and error rate for 5 instances of Frontend service
+
+|   Requests	|  Error Rate (%) |  Throughput(per second) 	|
+|:--:	|:---:	|:---:	|
+|    5000 	|  5.22 	|   97.4 	|
+|    10000 	|  6.26 	|   288.2	|
+|    15000 	|  42.41	|   369.0	|
 
 
-It shows that error rate decreases as number of instances increases.
+We observed that by performing vertical scaling throughput increases whereas the error rate decreases. As the number of instances increases, there are more instances available to handle requests correctly.
 
 ### Added Sleep data and other additional tracking information on the website
 
