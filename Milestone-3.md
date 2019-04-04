@@ -90,7 +90,8 @@ We performed load balancing testing on each microservices as well as on frontend
 |         10000  |6.65   |    265.9  |
 |         15000  |  29.75 | 147.2  | 
 
-All graphical results are present ![here](https://github.com/airavata-courses/Gateway-Falcons/wiki/Milestone-3-Jmeter)
+All graphical results are present[here](https://github.com/airavata-courses/Gateway-Falcons/wiki/Milestone-3-Jmeter)
+
 Response code for second graphs shows that the server process requests most of the time successfully.
 Server hit per second for almost all services is high.
 To improve the throughput, we can reduce the external HTTP requests. We can also add cache. 
@@ -102,27 +103,13 @@ We could not process more requests because of Java Heap limitation. From all tab
 
 To improve throughput, we decided to do vertical scaling. We increased the instances from 3 to 5. We performed similar load testing for 5 instances.
 
-<details>
-<summary> For 5 instances </summary>
+### The throughput/second and error rate for 5 instances of Backend service
 
-Graph Result
-![Graph](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/Graph%20Results_5000_5.png)
----
-Response code for second for 5000 requests
-![Response code](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/jp%40gc%20-%20Response%20Codes%20per%20Second_5000_5.png)
-
-Response code for second for 15000 requests
-![15000 request](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/jp%40gc%20-%20Response%20Codes%20per%20Second_15000_5.png)
-
-From these two graphs, we can conclude that the server process requests most of the time successfully.
-
----
-Server hit per second for 5000 requests
-![server hit](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/jp%40gc%20-%20Hits%20per%20Second_5000_5.png)
-Server hit per second for 15000 requests
-![server hit for 15000](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Fitbit/jp%40gc%20-%20Hits%20per%20Second_15000_5.png)
-
-</details>
+|   Requests	|  Error Rate (%) |  Throughput(per second) 	|
+|:--:	|:---:	|:---:	|
+|    5000 	|  0 	|   494.2 	|
+|    10000 	|   0 	|   991.8	|
+|    15000	|  0	|   637.3	|
 
 ### The throughput/second and error rate for 5 instances of Fitbit service
 
@@ -132,13 +119,7 @@ Server hit per second for 15000 requests
 |    10000 	|   11.9 	|  249.4 	|
 |    15000	|  29.79 	|   416.3	|
 
-### The throughput/second and error rate for 5 instances of Backend service
 
-|   Requests	|  Error Rate (%) |  Throughput(per second) 	|
-|:--:	|:---:	|:---:	|
-|    5000 	|  0 	|   494.2 	|
-|    10000 	|   0 	|   991.8	|
-|    15000	|  0	|   637.3	|
 
 ### The throughput/second and error rate for 5 instances of DropBox service
 
@@ -346,3 +327,5 @@ In JMeter, we faced a memory issue to execute test plan with a higher number of 
 ***
 
 
+
+***
