@@ -1,31 +1,54 @@
 ## JMeter results for system
 
-
-
-
 <details>
   <summary> Backend (3 Instances , 5000 requests)</summary>
-
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Backend/32%20-%203instances/graph_5000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Backend/32%20-%203instances/hits_5000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Backend/32%20-%203instances/rc_5000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Backend/32%20-%203instances/summary_5000.png)
 </details>
 <details>
   <summary> Backend (3 Instances , 10000 requests)</summary>
+
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Backend/32%20-%203instances/graph_10000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Backend/32%20-%203instances/hits_10000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Backend/32%20-%203instances/rc_10000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Backend/32%20-%203instances/summary_10000.png)
 
 </details>
 <details>
   <summary> Backend (3 Instances , 15000 requests)</summary>
 
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Backend/32%20-%203instances/graph_15000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Backend/32%20-%203instances/hits_15000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Backend/32%20-%203instances/rc_15000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Backend/32%20-%203instances/summary_15000.png)
 </details>
+
 <details>
   <summary> Backend (5 Instances , 5000 requests)</summary>
+
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Backend/32-5%20instances/graph_5000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Backend/32-5%20instances/hits_5000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Backend/32-5%20instances/rc_5000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Backend/32-5%20instances/summary_5000.png)
 
 </details>
 <details>
   <summary> Backend (5 Instances , 10000 requests)</summary>
 
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Backend/32-5%20instances/graph_10000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Backend/32-5%20instances/hits_10000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Backend/32-5%20instances/rc_10000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Backend/32-5%20instances/summary_10000.png)
+
 </details>
 <details>
   <summary> Backend (5 Instances , 15000 requests)</summary>
-
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Backend/32-5%20instances/graph_15000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Backend/32-5%20instances/hits_15000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Backend/32-5%20instances/rc_15000.png)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/JMeter/Backend/32-5%20instances/summary_15000.png)
 </details>
 
 <details>
