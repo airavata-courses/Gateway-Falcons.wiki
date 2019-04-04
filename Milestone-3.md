@@ -116,7 +116,10 @@ Server hit per second for 15000 requests
 |         10000  |6.65   |    265.9  |
 |         15000  |  29.75 | 147.2  | 
 
-To improve the throughput, we can reduce the external HTTP requests. We can also add cache. We could not process more requests because of Java Heap limitation. From all tables, we can see that the system could process around 15000 requests with a 30% error rate.
+To improve the throughput, we can reduce the external HTTP requests. We can also add cache. 
+From above data, we can see that backend service and dropbox service perform well. For fibit service, we are using third party API which requires to login everytime to gather data. As our UI utilizes some heavy components so it's throughput is relatively less. 
+
+We could not process more requests because of Java Heap limitation. From all tables, we can see that the system could process around 15000 requests with a 30% error rate.
 
 ---
 
