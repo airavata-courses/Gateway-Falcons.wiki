@@ -40,6 +40,8 @@ Apache Jenkins runs a build whenever there is a new commit pushed to the microse
 8. Return Successful Build Status
 
 ### Performed fault tolerance steps using Kube Monkey (Kubernetes variant of Chaos Monkey) 
+[AI and peer reviewers please let us know whenever you want to see Kube monkey in action, we will start the service]
+
 
 The work of Kube-Monkey is to terminate the pods randomly to see the effect of load balancing of the Kubernetes system
 If we see the Kube monkey logs, we notice that it randomly kills different pods in the whitelisted namespaces at a scheduled time or periodic intervals. 
