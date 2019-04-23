@@ -1,0 +1,197 @@
+## Revised architecture diagram and user stories
+Please refer [Home](https://github.com/airavata-courses/Gateway-Falcons/wiki)
+
+## Task accomplished in this milestone
+
+*  OpenId Authentication using Oauth
+*  Setup HAProxy on IU & TACC
+*  Setup Nginx Reverse Proxy for intra-network cluster communication
+*  Setup Blue-Green deployment on Kubernetes
+*  Setup CI/CD to build & deploy Blue, Green Branches for each microservice 
+*  Revamp the website for additional information along with Landing Page
+
+[Tyler]
+[Praneta] 
+
+## Detailed Information
+
+### OpenId Authentication using Oauth 
+[Praneta]
+[Tyler]
+
+### Setup HAProxy on IU & TACC
+
+### Setup Nginx Reverse Proxy for intra-network cluster communication
+
+### Setup Blue-Green deployment on Kubernetes
+
+### Setup CI/CD to build & deploy Blue, Green Branches for each microservice 
+
+### Revamp the website for additional information along with Landing Page
+[Praneta]
+[Tyler]
+
+
+## Improvements from Project 3
+
+* We worked on the front end to make it more user-friendly. We also improved diet and fitness microservices to increase security.
+* The project need not be manually installed on one machine to be able to work completely and can be accessed from anywhere.
+* We have embraced the distributed systems architecture to enhance the project's scalability and availability. 
+
+## Steps to run the project
+ 
+
+* Jenkins Server: http://149.165.170.222:8080 (Credentials have been mailed to the peer reviewers and AIs)
+
+* Check KubeMonkey logs to see different microservices being terminated and check deployment logs to see how the respective pods were killed and new pods were spawned almost immediately.
+
+* Check Kubernetes Dashboard
+
+## Development Branches are as follows:
+
+### DevOps 
+
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/dev_ops
+
+**Purpose**: This branch contains all the different YAML files which were used for the deployment of different microservices including the front-end. It also contains configuration maps and deployment files for Kube Monkey which performs load balancing testing on the system
+
+****
+
+
+### Backend Server
+
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/server-dev
+
+**Jenkins Pipeline Name**: BackEnd_Pipeline
+
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/BackEnd_Pipeline/
+
+**Test URL**: http://149.165.168.185:30032/
+
+**Purpose**: This server is built using the NodeJS Express Framework. It involves fetching data stored on the mongo databases received from the cron jobs. It also facilitates image management from the Media management microservice. This is the only point of contact for the front end of the application to fetch and send data.
+
+****
+### Backend Data Microservice
+
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/server-dev
+
+**Jenkins Pipeline Name**: BackEnd_Pipeline
+
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/BackEnd_Pipeline/
+
+**Test URL**: http://149.165.168.185:30072/
+
+**Purpose**: This microservice transmits the data from database and sends it to the backend server. It is created to prevent the bottleneck creation on the backend server and avoid single point of failure on backend server.
+
+****
+### Backend Dropbox
+
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/server-dev
+
+**Jenkins Pipeline Name**: BackEnd_Pipeline
+
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/BackEnd_Pipeline/
+
+**Test URL**: http://149.165.168.185:30092/ 
+
+**Purpose**: This automatically (via a cron job) pulls in the respective data sets from various devices to be added to the DB:
+
+* blood pressure data 
+* cardio mood data
+
+
+****
+
+### Fitness Service
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/fitness-service
+
+**Jenkins Pipeline Name**: FitnessPipeline
+
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/FitnessPipeline/
+
+**Test URL**: http://149.165.168.185:30062/get 
+
+**Purpose**: This microservice is developed in Python using the Flask framework. It runs as a cron job which fetches the latest diet data from Strava API. The data includes the outdoor activities performed recently by the user which can be Biking, Running, etc.
+
+
+***
+### Diet Service
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/diet-service
+
+**Jenkins Pipeline Name**: Dietpipeline
+
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Dietpipeline/
+
+**Test URL**: http://149.165.168.185:30082/add
+
+
+**Purpose**: This microservice is developed in Python using the Flask framework. It runs as a cron job which fetches the latest diet data from the MyFitnessPal database. The data includes the number of calories, nutritional information, and food items.
+
+***
+
+### Fitbit Data Tracker
+[Praneta]
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/fitbit-service
+
+**Jenkins Pipeline Name**: Fitbitpipeline
+
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Fitbitpipeline/
+
+**Test URL**: http://149.165.168.185:30052/getsleep
+http://149.165.168.185:30052/getstat
+http://149.165.168.185:30052/getheartrate
+
+**Purpose**: 
+This microservice is used to track sleep data, heart rate data and intraday heart rate from Fitbit app. It is developed in python Flask Framework. It runs as a cron job which fetches the latest data from the Fitbit database. 
+***
+
+### Front End
+
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/react-ui
+
+**Jenkins Pipeline Name**: Front_End_Pipeline
+
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Front_End_Pipeline/
+
+**Test URL**: http://149.165.168.185:30042/
+
+**Purpose**: This is the front end of the application which displays all the integrated output of the application
+
+***
+
+
+### Deploy Complete Application
+
+We have also built a separate pipeline which can run all the individual pipelines and deploy the complete project on their respective production servers servers
+
+**Jenkins Pipeline Name**: Deploy_Application
+
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/deploy_application/
+
+
+
+## Challenges faced
+
+**Dockerizing**
+Each microservice was in a different programming language, we had to try different ways to build them to a container and deploy them to container along with the necessary credentials, configuration files and important information.  
+
+**Kubernetes Setup**
+We faced a lot of issues while setting up the Kubernetes cluster especially while adding slaves to the cluster. We had to start from scratch to get it working. 
+
+**Kube Monkey**
+We couldn't find enough documentation for Kube Monkey so faced a little difficulty while setting up the kube monkey, analyzing its actions and understanding its working.
+
+
+**Front-end**
+
+Learning and eventually  customizing layouts as per the clients based on the new theme.
+
+**JMeter**
+
+In JMeter, we faced a memory issue to execute test plan with a higher number of requests. We modified the heap size to resolve this issue.
+
+***
+
+
+
+***
