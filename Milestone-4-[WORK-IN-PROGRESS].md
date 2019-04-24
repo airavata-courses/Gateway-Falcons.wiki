@@ -161,33 +161,43 @@ We've also setup Jenkins Pipelines for each variant (blue and green) for every m
 
 #### Green Deployment
 
-**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/fitness-service
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/fitness-service-green
 
-**Jenkins Pipeline Name**: FitnessPipeline
+**Jenkins Pipeline Name**: Fitness_Green_Pipeline
 
-**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/FitnessPipeline/
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Fitness_Green_Pipeline/
 
 #### Blue Deployment
 
-**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/fitness-service
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/fitness-service-blue
 
-**Jenkins Pipeline Name**: FitnessPipeline
+**Jenkins Pipeline Name**: Fitness_Blue_Pipeline
 
-**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/FitnessPipeline/
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Fitness_Blue_Pipeline/
 
 
 ***
 ### Diet Service
-**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/diet-service
-
-**Jenkins Pipeline Name**: Dietpipeline
-
-**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Dietpipeline/
 
 **Test URL**: http://149.165.168.185:30082/add
 
-
 **Purpose**: This microservice is developed in Python using the Flask framework. It runs as a cron job which fetches the latest diet data from the MyFitnessPal database. The data includes the number of calories, nutritional information, and food items.
+
+#### Green Deployment
+
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/diet-service-green
+
+**Jenkins Pipeline Name**: Diet-green-pipeline
+
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Diet-green-pipeline/
+
+#### Blue Deployment
+
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/diet-service-blue
+
+**Jenkins Pipeline Name**: Diet-blue-pipeline
+
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Diet-blue-pipeline/
 
 ***
 
