@@ -20,10 +20,20 @@ Please refer [Home](https://github.com/airavata-courses/Gateway-Falcons/wiki)
 [Tyler]
 
 ### Setup HAProxy on IU & TACC
+We've set up the High Availablity Proxy application on an instance of IU and TACC. This is mapped to a DNS service using GoDaddy on http://www.schwenck.live
+IU URL:
+TACC URL:
+Stats: 
+The configuration file for this service has been uploaded in the configuration_files branch [URL]
 
 ### Setup Nginx Reverse Proxy for intra-network cluster communication
+We've set up the Nginx Reverse Proxy to ensure that the intra-network cluster communication among pods happens within the localhost and not via a hardcoded IP addresses. 
+This is done primarily for 2 reasons:
+*  To prevent exposing the ports and IP addresses of the services
+*  To ensure communication between microservices happens within the same network resulting in lower latency 
 
 ### Setup Blue-Green deployment on Kubernetes
+
 
 ### Setup CI/CD to build & deploy Blue, Green Branches for each microservice 
 
