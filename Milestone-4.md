@@ -79,8 +79,10 @@ You can test this system either using the Dashboard or by applying a service fil
 ###Creating a Service File
 * In order to test Blue-Green deployment for Backend Service, perform the following steps:
   *  Visit [Backend Test URL](http://149.165.168.185:30032/)
-  *  If it says blue deployment, then run the following command: **kubectl apply -f serviceBackendServerGreen.yaml**
-  *  If it says green deployment, then run the following command: **kubectl apply -f serviceBackendServerBlue.yaml**
+  *  If it says blue deployment, then run the following command: 
+**kubectl apply -f serviceBackendServerGreen.yaml**
+  *  If it says green deployment, then run the following command: 
+**kubectl apply -f serviceBackendServerBlue.yaml**
   *  Now revisit the [UI URL](http://149.165.168.185:30032/)
 
 
@@ -291,4 +293,3 @@ We faced a lot of issues while setting up the OpenID connect as we were using a 
 Learning and eventually customizing layouts to improve user experience.
 
 ***
-
