@@ -46,22 +46,25 @@ Branch Name:
 Pipeline URL:
 Git Branch URL:
 Deployment Name:
+Test URL:
 
 Branch Name:
 Pipeline URL:
 Git Branch URL:
 Deployment Name:
+Test URL:
 
 Branch Name:
 Pipeline URL:
 Git Branch URL:
 Deployment Name:
-
+Test URL:
 
 Branch Name:
 Pipeline URL:
 Git Branch URL:
 Deployment Name:
+Test URL:
 
 ### Revamp the website for additional information along with Landing Page
 [Praneta]
