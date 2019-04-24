@@ -18,8 +18,9 @@ Please refer [Home](https://github.com/airavata-courses/Gateway-Falcons/wiki)
 ### OpenID Connect for Authentication
 
 We used OpenID connect protocol for Authentication.  We used the Auth0 service for authentication.
-Our website technically doesn't have anything logged in user specific, but to fulfill the assignment 4 requirements we have incorportated the feature
-Test URL:
+Our website technically doesn't have anything logged in user specific, but to fulfill the assignment 4 requirements we have incorporated the feature.
+
+Test URL: http://149.165.168.185/dashboards/login
 
 [Praneta]
 [Tyler]
@@ -43,33 +44,6 @@ Eg. The backend microservice has 2 versions: v1.0 (backend-green deployment) and
 
 ### Setup CI/CD to build & deploy Blue, Green Branches for each microservice 
 We've also setup Jenkins Pipelines for each variant (blue and green) for every microservice which builds and deploys the new code on the server. Every time, there is a commit on either deployment is pushed on the Kubernetes master, traffic is routed to the latest version of the microservice.
-
-
-###Jenkins Pipelines:
-[PRANETA]
-Branch Name:
-Pipeline URL:
-Git Branch URL:
-Deployment Name:
-Test URL:
-
-Branch Name:
-Pipeline URL:
-Git Branch URL:
-Deployment Name:
-Test URL:
-
-Branch Name:
-Pipeline URL:
-Git Branch URL:
-Deployment Name:
-Test URL:
-
-Branch Name:
-Pipeline URL:
-Git Branch URL:
-Deployment Name:
-Test URL:
 
 ### Revamp the website for additional information along with Landing Page
 [Praneta]
@@ -104,37 +78,56 @@ Test URL:
 
 ### Backend Server
 
-**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/server-dev
-
-**Jenkins Pipeline Name**: BackEnd_Pipeline
-
-**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/BackEnd_Pipeline/
-
 **Test URL**: http://149.165.168.185:30032/
 
 **Purpose**: This server is built using the NodeJS Express Framework. It involves fetching data stored on the mongo databases received from the cron jobs. It also facilitates image management from the Media management microservice. This is the only point of contact for the front end of the application to fetch and send data.
 
+#### Green Deployment
+
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/server-dev-green
+
+**Jenkins Pipeline Name**: Backend_green_Pipeline
+
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Backend_green_Pipeline/
+
+
+#### Blue Deployement
+
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/server-dev-blue
+
+**Jenkins Pipeline Name**: BackEnd_Blue_Pipeline
+
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Backend_Blue_Pipeline/
+
+
 ****
 ### Backend Data Microservice
 
-**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/server-dev
-
-**Jenkins Pipeline Name**: BackEnd_Pipeline
-
-**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/BackEnd_Pipeline/
-
 **Test URL**: http://149.165.168.185:30072/
 
-**Purpose**: This microservice transmits the data from database and sends it to the backend server. It is created to prevent the bottleneck creation on the backend server and avoid single point of failure on backend server.
+**Purpose**: This microservice transmits the data from the database and sends it to the backend server. It is created to prevent the bottleneck creation on the backend server and avoid a single point of failure on the backend server.
+
+#### Green Deployment
+
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/server-dev-green
+
+**Jenkins Pipeline Name**: Backend_green_Pipeline
+
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Backend_green_Pipeline/
+
+
+#### Blue Deployment
+
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/server-dev-blue
+
+**Jenkins Pipeline Name**: BackEnd_Blue_Pipeline
+
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Backend_Blue_Pipeline/
+
+
 
 ****
 ### Backend Dropbox
-
-**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/server-dev
-
-**Jenkins Pipeline Name**: BackEnd_Pipeline
-
-**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/BackEnd_Pipeline/
 
 **Test URL**: http://149.165.168.185:30092/ 
 
@@ -143,6 +136,22 @@ Test URL:
 * blood pressure data 
 * cardio mood data
 
+#### Green Deployment
+
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/server-dev-green
+
+**Jenkins Pipeline Name**: Backend_green_Pipeline
+
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Backend_green_Pipeline/
+
+
+#### Blue Deployment
+
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/server-dev-blue
+
+**Jenkins Pipeline Name**: BackEnd_Blue_Pipeline
+
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Backend_Blue_Pipeline/
 
 ****
 
