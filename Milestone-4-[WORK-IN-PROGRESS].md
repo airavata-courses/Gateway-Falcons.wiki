@@ -24,11 +24,14 @@ Test URL: http://149.165.168.185/dashboards/login
 
 We've set up the High Availablity Proxy application on an instance of IU and TACC. This is mapped to a DNS service using GoDaddy on http://www.schwenck.live
 
-IU URL:
+IU URL: http://149.165.170.43
 
-TACC URL: http://129.114.16.248/haproxy?stats
+IU stats:  http://149.165.170.43/haproxy?stats
 
-Stats: 
+TACC URL: http://129.114.16.248
+
+TACC stats: http://129.114.16.248/haproxy?stats
+
 The configuration file for this service has been uploaded in the configuration_files branch [URL]
 
 ### Setup Nginx Reverse Proxy for intra-network cluster communication
