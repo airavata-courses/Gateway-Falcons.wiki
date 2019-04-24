@@ -256,20 +256,13 @@ This microservice is used to track sleep data, heart rate data and intraday hear
 
 ## Challenges faced
 
-**Dockerizing**
-Each microservice was in a different programming language, we had to try different ways to build them to a container and deploy them to the container along with the necessary credentials, configuration files and important information.  
+**OpenID Connect for Authentication**
 
-**Kubernetes Setup**
-We faced a lot of issues while setting up the Kubernetes cluster especially while adding slaves to the cluster. We had to start from scratch to get it working. 
-
-**Kube Monkey**
-We couldn't find enough documentation for Kube Monkey so faced a little difficulty while setting up the kube monkey, analyzing its actions and understanding its working.
-
+We faced a lot of issues while setting up the OpenID connect as we were using a hash router. We need to change the router to browser router to manipulate the history.
 
 **Front-end**
 
-Learning and eventually customizing layouts as per the clients based on the new theme.
-
+Learning and eventually customizing layouts to improve user experience.
 
 ***
 
