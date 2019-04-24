@@ -17,7 +17,7 @@ Please refer [Home](https://github.com/airavata-courses/Gateway-Falcons/wiki)
 
 ### OpenID Connect for Authentication
 
-We used OpenID connect protocol for Authentication.  We used the Auth0 service for Authentication.
+We used OpenID connect protocol for Authentication.  We used the Auth0 service for authentication.
 
 [Praneta]
 [Tyler]
