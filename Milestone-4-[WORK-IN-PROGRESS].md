@@ -10,9 +10,6 @@ Please refer [Home](https://github.com/airavata-courses/Gateway-Falcons/wiki)
 *  Setup CI/CD to build & deploy Blue, Green Branches for each microservice 
 *  Revamp the website for additional information along with Landing Page
 
-[Tyler]
-[Praneta] 
-
 ## Detailed Information
 
 ### OpenID Connect for Authentication
@@ -21,9 +18,6 @@ We used OpenID connect protocol for Authentication.  We used the Auth0 service f
 Our website technically doesn't have anything logged in user specific, but to fulfill the assignment 4 requirements we have incorporated the feature.
 
 Test URL: http://149.165.168.185/dashboards/login
-
-[Praneta]
-[Tyler]
 
 ### Setup HAProxy on IU & TACC
 We've set up the High Availablity Proxy application on an instance of IU and TACC. This is mapped to a DNS service using GoDaddy on http://www.schwenck.live
