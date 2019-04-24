@@ -65,7 +65,7 @@ To improve the user experience, we added a landing page on the front end. We als
  
 You can test this system either using the Dashboard or by applying a service file:
 
-###Dashboard
+### Dashboard
 * Jenkins Server: http://149.165.170.222:8080 (Credentials have been mailed to the peer reviewers and AIs)
 
 * Check Kubernetes Dashboard: http://149.165.168.185:31567/#!/overview?namespace=default
@@ -76,7 +76,7 @@ You can test this system either using the Dashboard or by applying a service fil
   *  Now revisit the [UI URL](http://149.165.168.185/landing)
  
 ***
-###Creating a Service File
+### Creating a Service File
 * In order to test Blue-Green deployment for Backend Service, perform the following steps:
   *  Visit [Backend Test URL](http://149.165.168.185:30032/)
   *  If it says blue deployment, then run the following command: 
