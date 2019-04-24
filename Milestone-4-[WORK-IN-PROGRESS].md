@@ -21,8 +21,11 @@ Test URL: http://149.165.168.185/dashboards/login
 
 ### Setup HAProxy on IU & TACC
 We've set up the High Availablity Proxy application on an instance of IU and TACC. This is mapped to a DNS service using GoDaddy on http://www.schwenck.live
+
 IU URL:
+
 TACC URL:
+
 Stats: 
 The configuration file for this service has been uploaded in the configuration_files branch [URL]
 
