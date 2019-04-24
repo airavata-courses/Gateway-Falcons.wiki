@@ -32,7 +32,7 @@ TACC URL: http://129.114.16.248
 
 TACC stats: http://129.114.16.248/haproxy?stats
 
-The configuration file for this service has been uploaded in the configuration_files branch [URL]
+The configuration file for this service has been uploaded in the configuration_files branch 
 
 ### Setup Nginx Reverse Proxy for intra-network cluster communication
 
@@ -76,6 +76,12 @@ To improve the user experience, we added a landing page on the front end. We als
 ***
 
 ## Development Branches are as follows:
+
+### Configuration_Files
+
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/configuration_files
+
+**Purpose**: This branch contains all the configuration files for HAProxy and Nginx Reverse Proxy.
 
 ### DevOps 
 
