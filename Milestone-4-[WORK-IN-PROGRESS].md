@@ -3,7 +3,7 @@ Please refer [Home](https://github.com/airavata-courses/Gateway-Falcons/wiki)
 
 ## Task accomplished in this milestone
 
-*  OpenId Authentication using Oauth
+*  OpenID Connect for Authentication
 *  Setup HAProxy on IU & TACC
 *  Setup Nginx Reverse Proxy for intra-network cluster communication
 *  Setup Blue-Green deployment on Kubernetes
@@ -15,7 +15,10 @@ Please refer [Home](https://github.com/airavata-courses/Gateway-Falcons/wiki)
 
 ## Detailed Information
 
-### OpenId Authentication using Oauth 
+### OpenID Connect for Authentication
+
+We used OpenID connect protocol for Authentication.  We used the Auth0 service for Authentication.
+
 [Praneta]
 [Tyler]
 
