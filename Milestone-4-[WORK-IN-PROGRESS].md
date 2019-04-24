@@ -202,12 +202,6 @@ We've also setup Jenkins Pipelines for each variant (blue and green) for every m
 ***
 
 ### Fitbit Data Tracker
-[Praneta]
-**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/fitbit-service
-
-**Jenkins Pipeline Name**: Fitbitpipeline
-
-**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Fitbitpipeline/
 
 **Test URL**: http://149.165.168.185:30052/getsleep
 http://149.165.168.185:30052/getstat
@@ -217,17 +211,44 @@ http://149.165.168.185:30052/getheartrate
 This microservice is used to track sleep data, heart rate data and intraday heart rate from Fitbit app. It is developed in python Flask Framework. It runs as a cron job which fetches the latest data from the Fitbit database. 
 ***
 
+### Green Deployment
+
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/fitbit-service-green
+
+**Jenkins Pipeline Name**: Fitbit_green_Pipeline
+
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Fitbit_Green_Pipeline/
+
+### Blue Deployment
+
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/fitbit-service-blue
+
+**Jenkins Pipeline Name**: Fitbit_blue_Pipeline
+
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Fitbit_blue_Pipeline/
+
 ### Front End
-
-**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/react-ui
-
-**Jenkins Pipeline Name**: Front_End_Pipeline
-
-**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Front_End_Pipeline/
 
 **Test URL**: http://149.165.168.185:30042/
 
 **Purpose**: This is the front end of the application which displays all the integrated output of the application
+
+### Green Deployment
+
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/milestone_4_green
+
+**Jenkins Pipeline Name**: Front_end_M4_Green_pipeline
+
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Front_end_M4_Green_pipeline/
+
+### Green Deployment
+
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/milestone_4_green
+
+**Jenkins Pipeline Name**: Front_end_M4_Green_pipeline
+
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Front_end_M4_Green_pipeline/
+
 
 ***
 
