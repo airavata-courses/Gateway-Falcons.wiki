@@ -1,4 +1,5 @@
 ## Revised architecture diagram and user stories
+
 Please refer [Home](https://github.com/airavata-courses/Gateway-Falcons/wiki)
 
 ## Task accomplished in this milestone
@@ -20,6 +21,7 @@ Our website technically doesn't have anything logged in user specific, but to fu
 Test URL: http://149.165.168.185/dashboards/login
 
 ### Setup HAProxy on IU & TACC
+
 We've set up the High Availablity Proxy application on an instance of IU and TACC. This is mapped to a DNS service using GoDaddy on http://www.schwenck.live
 
 IU URL:
@@ -30,22 +32,24 @@ Stats:
 The configuration file for this service has been uploaded in the configuration_files branch [URL]
 
 ### Setup Nginx Reverse Proxy for intra-network cluster communication
+
 We've set up the Nginx Reverse Proxy to ensure that the intra-network cluster communication among pods happens within the localhost and not via a hardcoded IP addresses. 
 This is done primarily for 2 reasons:
 *  To prevent exposing the ports and IP addresses of the services
 *  To ensure communication between microservices happens within the same network resulting in lower latency 
 
 ### Setup Blue-Green deployment on Kubernetes
+
 We've also set up the blue and green branches for each microservice to ensure that one of them is ahead of the other for every release version. So, at any point of time, 2 versions of each microservice deployed on the Kubernetes master ensure that if the newer update has some issues, traffic can be routed to the other deployment
 Eg. The backend microservice has 2 versions: v1.0 (backend-green deployment) and v1.1 (backend-blue deployment) active on Kubernetes master. If there is some issue with the latest version [v1.1 (backend-blue deployment)], we can set the service to route all the traffic to v1.0 (backend-green deployment)
 
 ### Setup CI/CD to build & deploy Blue, Green Branches for each microservice 
+
 We've also setup Jenkins Pipelines for each variant (blue and green) for every microservice which builds and deploys the new code on the server. Every time, there is a commit on either deployment is pushed on the Kubernetes master, traffic is routed to the latest version of the microservice.
 
 ### Revamp the website for additional information along with Landing Page
-[Praneta]
-[Tyler]
 
+To improve the user experience, we added a landing page on the front end. We also added a few enhancements to make UI better.
 
 ## Improvements from Project 3
 
