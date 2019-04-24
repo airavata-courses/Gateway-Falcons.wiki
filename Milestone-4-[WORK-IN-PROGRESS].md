@@ -209,7 +209,7 @@ http://149.165.168.185:30052/getheartrate
 
 **Purpose**: 
 This microservice is used to track sleep data, heart rate data and intraday heart rate from Fitbit app. It is developed in python Flask Framework. It runs as a cron job which fetches the latest data from the Fitbit database. 
-***
+
 
 ### Green Deployment
 
@@ -226,6 +226,7 @@ This microservice is used to track sleep data, heart rate data and intraday hear
 **Jenkins Pipeline Name**: Fitbit_blue_Pipeline
 
 **Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Fitbit_blue_Pipeline/
+****
 
 ### Front End
 
@@ -241,32 +242,20 @@ This microservice is used to track sleep data, heart rate data and intraday hear
 
 **Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Front_end_M4_Green_pipeline/
 
-### Green Deployment
+### Blue Deployment
 
-**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/milestone_4_green
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/milestone_4_blue
 
-**Jenkins Pipeline Name**: Front_end_M4_Green_pipeline
+**Jenkins Pipeline Name**: Front_end_M4_Blue_pipeline
 
-**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Front_end_M4_Green_pipeline/
-
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Front_end_M4_Blue_pipeline/
 
 ***
-
-
-### Deploy Complete Application
-
-We have also built a separate pipeline which can run all the individual pipelines and deploy the complete project on their respective production servers servers
-
-**Jenkins Pipeline Name**: Deploy_Application
-
-**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/deploy_application/
-
-
 
 ## Challenges faced
 
 **Dockerizing**
-Each microservice was in a different programming language, we had to try different ways to build them to a container and deploy them to container along with the necessary credentials, configuration files and important information.  
+Each microservice was in a different programming language, we had to try different ways to build them to a container and deploy them to the container along with the necessary credentials, configuration files and important information.  
 
 **Kubernetes Setup**
 We faced a lot of issues while setting up the Kubernetes cluster especially while adding slaves to the cluster. We had to start from scratch to get it working. 
@@ -277,7 +266,7 @@ We couldn't find enough documentation for Kube Monkey so faced a little difficul
 
 **Front-end**
 
-Learning and eventually  customizing layouts as per the clients based on the new theme.
+Learning and eventually customizing layouts as per the clients based on the new theme.
 
 **JMeter**
 
@@ -285,6 +274,3 @@ In JMeter, we faced a memory issue to execute test plan with a higher number of 
 
 ***
 
-
-
-***
