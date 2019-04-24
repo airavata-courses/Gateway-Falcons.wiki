@@ -26,7 +26,7 @@ We've set up the High Availablity Proxy application on an instance of IU and TAC
 
 IU URL:
 
-TACC URL:
+TACC URL: http://129.114.16.248/haproxy?stats
 
 Stats: 
 The configuration file for this service has been uploaded in the configuration_files branch [URL]
