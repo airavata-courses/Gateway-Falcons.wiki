@@ -9,7 +9,7 @@ The goal of this project is to provide a standalone application for people who e
 
 ## Architecture 
 
-![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/images/Architecture_diagram.jpeg)
+![](https://github.com/airavata-courses/Gateway-Falcons/blob/master/images/Kubernetes_architecture.jpg)
 
 
 ## User Stories
