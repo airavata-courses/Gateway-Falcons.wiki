@@ -66,9 +66,11 @@ To improve the user experience, we added a landing page on the front end. We als
 * Check Kubernetes Dashboard: http://149.165.168.185:31567/#!/overview?namespace=default
 
 * In order to test Blue-Green deployment for frontend, perform the following steps:
-1. Visit [UI url](http://149.165.168.185/landing)
-2. In Kubernetes Dashboard [Frontend Service](http://149.165.168.185:31567/#!/service/default/frontend?namespace=default),update the **color: blue** to **color: green** or vice-versa.
-3. Now revisit the [UI url](http://149.165.168.185/landing)
+  - Visit [UI URL](http://149.165.168.185/landing)
+  - In Kubernetes Dashboard [Frontend Service](http://149.165.168.185:31567/#!/service/default/frontend?namespace=default),update the **color: blue** to **color: green** or vice-versa.
+  - Now revisit the [UI URL](http://149.165.168.185/landing)
+ 
+***
 
 ## Development Branches are as follows:
 
