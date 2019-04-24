@@ -175,7 +175,6 @@ We've also setup Jenkins Pipelines for each variant (blue and green) for every m
 
 **Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Fitness_Blue_Pipeline/
 
-
 ***
 ### Diet Service
 
@@ -204,7 +203,9 @@ We've also setup Jenkins Pipelines for each variant (blue and green) for every m
 ### Fitbit Data Tracker
 
 **Test URL**: http://149.165.168.185:30052/getsleep
+
 http://149.165.168.185:30052/getstat
+
 http://149.165.168.185:30052/getheartrate
 
 **Purpose**: 
@@ -268,9 +269,6 @@ We couldn't find enough documentation for Kube Monkey so faced a little difficul
 
 Learning and eventually customizing layouts as per the clients based on the new theme.
 
-**JMeter**
-
-In JMeter, we faced a memory issue to execute test plan with a higher number of requests. We modified the heap size to resolve this issue.
 
 ***
 
