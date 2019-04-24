@@ -63,9 +63,12 @@ To improve the user experience, we added a landing page on the front end. We als
 
 * Jenkins Server: http://149.165.170.222:8080 (Credentials have been mailed to the peer reviewers and AIs)
 
-* Check KubeMonkey logs to see different microservices being terminated and check deployment logs to see how the respective pods were killed and new pods were spawned almost immediately.
+* Check Kubernetes Dashboard: http://149.165.168.185:31567/#!/overview?namespace=default
 
-* Check Kubernetes Dashboard
+* In order to test Blue-Green deployment for frontend, perform the following steps:
+1. Visit [UI url](http://149.165.168.185/landing)
+2. In Kubernetes Dashboard [Frontend Service](http://149.165.168.185:31567/#!/service/default/frontend?namespace=default),update the **color: blue** to **color: green** or vice-versa.
+3. Now revisit the [UI url](http://149.165.168.185/landing)
 
 ## Development Branches are as follows:
 
