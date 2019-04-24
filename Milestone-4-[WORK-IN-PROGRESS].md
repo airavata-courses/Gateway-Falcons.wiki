@@ -124,8 +124,6 @@ We've also setup Jenkins Pipelines for each variant (blue and green) for every m
 
 **Jenkins Pipeline URL**: http://149.165.170.222:8080/job/Backend_Blue_Pipeline/
 
-
-
 ****
 ### Backend Dropbox
 
@@ -156,15 +154,26 @@ We've also setup Jenkins Pipelines for each variant (blue and green) for every m
 ****
 
 ### Fitness Service
+
+**Test URL**: http://149.165.168.185:30062/get 
+
+**Purpose**: This microservice is developed in Python using the Flask framework. It runs as a cron job which fetches the latest diet data from Strava API. The data includes the outdoor activities performed recently by the user which can be Biking, Running, etc.
+
+#### Green Deployment
+
 **Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/fitness-service
 
 **Jenkins Pipeline Name**: FitnessPipeline
 
 **Jenkins Pipeline URL**: http://149.165.170.222:8080/job/FitnessPipeline/
 
-**Test URL**: http://149.165.168.185:30062/get 
+#### Blue Deployment
 
-**Purpose**: This microservice is developed in Python using the Flask framework. It runs as a cron job which fetches the latest diet data from Strava API. The data includes the outdoor activities performed recently by the user which can be Biking, Running, etc.
+**Branch URL**: https://github.com/airavata-courses/Gateway-Falcons/tree/fitness-service
+
+**Jenkins Pipeline Name**: FitnessPipeline
+
+**Jenkins Pipeline URL**: http://149.165.170.222:8080/job/FitnessPipeline/
 
 
 ***
