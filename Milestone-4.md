@@ -16,7 +16,7 @@ Please refer [Home](https://github.com/airavata-courses/Gateway-Falcons/wiki)
 ### OpenID Connect for Authentication
 
 We used OpenID connect protocol for Authentication.  We used the Auth0 service for authentication.
-Our website technically doesn't have anything logged in user specific, but to fulfill the assignment 4 requirements we have incorporated the feature.
+Our website technically doesn't have anything logged in user specific, but to fulfill the assignment four requirements we have incorporated the feature.
 
 Test URL: http://149.165.168.185/dashboards/login
 
@@ -293,3 +293,9 @@ We faced a lot of issues while setting up the OpenID connect as we were using a 
 Learning and eventually customizing layouts to improve user experience.
 
 ***
+## Milestone evolution
+In the 1st milestone, this project started with a tightly coupled application which needed to be installed manually on each system. That had multiple issues, as we faced platform-specific issues.
+In the 2nd milestone, we deployed all the microservices on every IU Jetstream instance. We also used Jenkins to automate CI/CD process and deploy on their existing JetStream instances.
+In the 3rd milestone, we dockerized all the microservices into their respective containers and deployed on a Kubernetes Master to make the application plug & play. We also used Kubemonkey (a variant of Netflix's ChaosMonkey) to test fault tolerance and JMeter for capacity testing of the system to check the microservice's 
+capacity limitations.
+In this milestone, we deployed on TACC jetstream servers as well. We also developed Blue Green deployment in the Kubernetes cluster for all deployments to ensure that there is an application which has an older version of the application actively running in the background. We also added OpenID authentication to authenticate the user with different sign-in methods. We also used HAProxy to load balance between the Kubernetes master hosted on different data centers. Lastly, we also implemented Nginx for intra-network communication between front-end and other microservices
